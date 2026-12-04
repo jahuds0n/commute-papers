@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Commute Papers</title>
+    <link>https://jahuds0n.github.io/commute-papers/</link>
+    <language>en-gb</language>
+    <description>Private feed: papers from my Paperpile queue, scripted in a sceptical clinical-epidemiology register.</description>
+    <itunes:author>Jonathan Hudson</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:category text="Science"/>
+    <itunes:image href="https://jahuds0n.github.io/commute-papers/cover.jpg"/>
+    <item>
+      <title>Cardiomyopathy registries: HCM codes, child DCM, myocarditis HF</title>
+      <guid isPermaLink="false">2026-12-04-3-papers-characterizing-clinically-recog</guid>
+      <pubDate>Fri, 04 Dec 2026 13:05:34 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-12-04-3-papers-characterizing-clinically-recog.html</link>
+      <description>Three registry and routine-data studies: recorded HCM prevalence across six European databases (more than five-fold spread, unvalidated codes), national incidence of childhood dilated cardiomyopathy in Sweden (0.62 per 100,000 person-years, flat over time), and Swedish Heart Failure Registry data showing myocarditis-related heart failure carries higher mortality than DCM-related heart failure (adjusted HR 1.29). All three are descriptive or observational signals rather than practice-changing evidence.</description>
+      <content:encoded><![CDATA[<p>Three registry and routine-data studies: recorded HCM prevalence across six European databases (more than five-fold spread, unvalidated codes), national incidence of childhood dilated cardiomyopathy in Sweden (0.62 per 100,000 person-years, flat over time), and Swedish Heart Failure Registry data showing myocarditis-related heart failure carries higher mortality than DCM-related heart failure (adjusted HR 1.29). All three are descriptive or observational signals rather than practice-changing evidence.</p><p><b>Try these first</b></p><p>Try these cold, before the first listen. Getting them wrong is the point. The answers are in the extracted-facts tables further down.</p>
+<p><strong>Paper 1: HCM prevalence across European databases</strong>
+1. Was a case in this study confirmed by anything other than a recorded code?
+2. Which source gave the higher prevalence, the UK primary-care data or the Catalan data linked to hospitals? Roughly how much higher?
+3. Name the design feature that could make prevalence rise even if nothing changed in the population.
+4. <em>(Close)</em> What were the lowest and highest prevalence estimates, and why wouldn't you quote either one as the true prevalence of HCM?</p>
+<p><strong>Paper 2: Childhood DCM incidence in Sweden</strong>
+5. A quarter of the cases came in by a different route from the rest. What was that route, and what confirmed them?
+6. Did incidence rise, fall, or stay flat over the period?
+7. Which group did worse, the youngest infants or the over-tens? What's the catch?
+8. <em>(Close)</em> What was the overall incidence, and which feature of the analysis makes the age/mortality result hard to take at face value?</p>
+<p><strong>Paper 3: Myocarditis-related HF vs DCM-HF and IHD-HF</strong>
+9. What could this registry address that the earlier myocarditis cohorts couldn't?
+10. Where in time was the excess risk concentrated?
+11. Against which comparator did myocarditis look worse: DCM, ischaemic disease, or both?
+12. <em>(Close)</em> What was the adjusted HR for death against DCM-HF, and what about the start of follow-up could inflate the early excess?</p><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-12-04-3-papers-characterizing-clinically-recog.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-12-04-3-papers-characterizing-clinically-recog.mp3" length="11539389" type="audio/mpeg"/>
+      <itunes:duration>1442</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Heart failure and DCM outcomes in England, Sweden and Denmark</title>
+      <guid isPermaLink="false">2026-12-04-3-papers-20-year-trends-in-cause-specifi</guid>
+      <pubDate>Fri, 04 Dec 2026 12:02:23 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-12-04-3-papers-20-year-trends-in-cause-specifi.html</link>
+      <description>Three observational national-data studies: English linked records show admissions after heart failure diagnosis rising while mortality barely moves, a Swedish registry shows one-year outcomes in dilated cardiomyopathy improving alongside a milder case mix, and Danish registers show out-of-hospital cardiac arrest several times more common but rare in absolute terms in non-ischaemic dilated cardiomyopathy. None changes practice, and case definitions and case mix limit all three.</description>
+      <content:encoded><![CDATA[<p>Three observational national-data studies: English linked records show admissions after heart failure diagnosis rising while mortality barely moves, a Swedish registry shows one-year outcomes in dilated cardiomyopathy improving alongside a milder case mix, and Danish registers show out-of-hospital cardiac arrest several times more common but rare in absolute terms in non-ischaemic dilated cardiomyopathy. None changes practice, and case definitions and case mix limit all three.</p><p><b>Try these first</b></p><p>Attempt these cold, before the first listen. Getting them wrong is the point. The answers are in the extracted-facts tables below.</p>
+<p><strong>Paper 1: English heart failure trends</strong>
+1. Was place of diagnosis a clinical judgement about severity, or something more mechanical?
+2. Which cause dominated admissions after diagnosis: heart failure itself, other cardiovascular disease, or something else?
+3. Which group's first-year mortality improved over time, men or women?
+4. Suppose you borrowed this incident heart failure definition. What's missing from the paper that you'd want first?
+5. What happened to first-year admissions over the study period, and what might make the recent mortality trend look kinder than it is?</p>
+<p><strong>Paper 2: Swedish dilated cardiomyopathy trends</strong>
+6. How did a patient get the dilated cardiomyopathy label: a validated phenotype, or a clinician's diagnosis?
+7. Which of the outcomes didn't move over time: death, hospitalisation, or transplantation?
+8. Why did the extra risk linked to devices fade over time? Did the devices get better?
+9. Imagine building a dilated cardiomyopathy cohort this registry's way. What would a reviewer push on first?
+10. What was the yearly trend in the composite, and what most limits reading it as better care?</p>
+<p><strong>Paper 3: Danish out-of-hospital cardiac arrest in non-ischaemic DCM</strong>
+11. Was "non-ischaemic" confirmed by imaging or angiography?
+12. Which relative figure should you quote, the crude one or the adjusted one, and why?
+13. Did the better resuscitation profile buy better survival?
+14. Who exactly were these patients compared against, and what does that do to the ratios?
+15. What would you need to rebuild this phenotype in English linked data?
+16. What was the adjusted hazard ratio, and what missing information most limits using it for defibrillator decisions?</p><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-12-04-3-papers-20-year-trends-in-cause-specifi.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-12-04-3-papers-20-year-trends-in-cause-specifi.mp3" length="13114466" type="audio/mpeg"/>
+      <itunes:duration>1639</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Coronary inflammation on plain CT, heart failure delays, CVD burden</title>
+      <guid isPermaLink="false">2026-12-03-3-papers-assessment-of-coronary-inflamma</guid>
+      <pubDate>Thu, 03 Dec 2026 08:48:22 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-12-03-3-papers-assessment-of-coronary-inflamma.html</link>
+      <description>A JAMA Cardiology cohort of an AI-derived coronary inflammation score from noncontrast calcium scans, a CPRD study of heart failure diagnostic pathways in English primary care, and a whole-population study of cardiovascular burden in England from 2020 to 2024. The inflammation score is promising but commercially entangled and untested in asymptomatic people, the heart failure audit shows widespread under-investigation with a confounded mortality comparison, and the burden study describes diagnoses rather than disease.</description>
+      <content:encoded><![CDATA[<p>A JAMA Cardiology cohort of an AI-derived coronary inflammation score from noncontrast calcium scans, a CPRD study of heart failure diagnostic pathways in English primary care, and a whole-population study of cardiovascular burden in England from 2020 to 2024. The inflammation score is promising but commercially entangled and untested in asymptomatic people, the heart failure audit shows widespread under-investigation with a confounded mortality comparison, and the burden study describes diagnoses rather than disease.</p><p><b>Try these first</b></p><p>Attempt these cold, before the first listen. Getting them wrong is the point. Answers are in the extracted-facts tables below.</p>
+<p><strong>Paper 1 — noncontrast FAI score (Chan et al.)</strong>
+1. Who were the validation-cohort patients: an asymptomatic screening population, or something else?
+2. Did the noncontrast score do clearly worse than the contrast-based (CCTA) version, or could the authors not separate them?
+3. Was the inflammation signal (per SD of score) strongest in people with zero calcium, or in people with heavy calcification?
+4. Why is the gain in AUC a fairer guide to added value than the headline hazard ratio?
+5. <em>Retrieval close:</em> What was the CAC-adjusted HR for the top decile against the bottom quartile of the NC FAI score, and what feature of the cohort stops you applying it to an asymptomatic patient with CAC = 0?</p>
+<p><strong>Paper 2 — heart failure diagnosis in primary care (Lawson et al.)</strong>
+1. Who is in this cohort, and who can never appear in it?
+2. Which investigation was used least: natriuretic peptide, echo, or specialist referral?
+3. Did primary-care investigation go with better or worse survival, and did that hold for both inpatient and outpatient diagnoses?
+4. Diagnostic lag roughly doubled. What explanation has nothing to do with worse care?
+5. <em>Retrieval close:</em> What was the adjusted HR comparing the worst pathway with the best, and why does it overstate the cost of delay?</p>
+<p><strong>Paper 3 — CVD burden in England 2020–24 (Allara et al.)</strong>
+1. What does this dataset do that hospital-only or regional estimates couldn't?
+2. Between heart failure incidence and heart failure prevalence, which clearly rose?
+3. Name one reason lower MI incidence after the pandemic might not mean fewer heart attacks.
+4. Which rare diagnosis touches your own work, and what odd pattern did it show?
+5. <em>Retrieval close:</em> What was the change in MI incidence after the pandemic, and what is the weakness of its baseline?</p><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-12-03-3-papers-assessment-of-coronary-inflamma.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-12-03-3-papers-assessment-of-coronary-inflamma.mp3" length="11771987" type="audio/mpeg"/>
+      <itunes:duration>1471</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Heart failure trends in Rotterdam and BP lowering across risk</title>
+      <guid isPermaLink="false">2026-12-01-2-papers-temporal-trends-of-heart-failur</guid>
+      <pubDate>Tue, 01 Dec 2026 14:56:17 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-12-01-2-papers-temporal-trends-of-heart-failur.html</link>
+      <description>A Rotterdam Study cohort analysis finds heart failure incidence falling across three decades while hypertension&#x27;s link to new heart failure weakens, though the shift towards established cardiovascular disease isn&#x27;t statistically confirmed. An NEJM individual-participant meta-analysis of 51 trials finds the same relative benefit from blood pressure lowering at every level of risk, but absolute benefit shrinks to an uncertain margin in the lowest-risk tenth while harms stay constant.</description>
+      <content:encoded><![CDATA[<p>A Rotterdam Study cohort analysis finds heart failure incidence falling across three decades while hypertension&#x27;s link to new heart failure weakens, though the shift towards established cardiovascular disease isn&#x27;t statistically confirmed. An NEJM individual-participant meta-analysis of 51 trials finds the same relative benefit from blood pressure lowering at every level of risk, but absolute benefit shrinks to an uncertain margin in the lowest-risk tenth while harms stay constant.</p><p><b>Try these first</b></p><p>Answer these cold, before your first listen. Getting them wrong is part of how this works. The answers are in the extracted-facts tables further down.</p>
+<p><strong>Paper 1: Rotterdam heart failure trends</strong></p>
+<ol>
+<li>The later snapshots include returning members of the original cohort. Which way would their presence push heart failure incidence in those snapshots?</li>
+<li>Across the three snapshots, did incidence and prevalence move together or in opposite directions?</li>
+<li>Which two risk factors weakened over time with a statistically supported trend, and which three strengthened without one?</li>
+<li>If you rebuilt these three snapshots in CPRD, which part of the design would you lose first?</li>
+<li><em>(Retrieval close)</em> What were the heart failure incidence rates in the first and last snapshots, with their intervals? What feature of the cohort makes you hesitate before calling that a true population trend?</li>
+</ol>
+<p><strong>Paper 2: BPLTTC, blood pressure lowering across the risk spectrum</strong></p>
+<ol start="6">
+<li>What can this analysis settle that the collaboration's earlier risk-stratified analysis couldn't?</li>
+<li>The risk model was fitted in the comparator arms and then applied to those same people. What does that inflate, and what does it leave alone?</li>
+<li>Across the tenths of risk, which stayed roughly constant: the relative reduction or the absolute reduction?</li>
+<li>Harms don't scale with baseline risk but benefits do. What happens to the balance as you move down the risk spectrum?</li>
+<li><em>(Retrieval close)</em> What was the overall hazard ratio, with its interval? Why does that number alone not justify treating someone in the bottom tenth of risk?</li>
+</ol><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-12-01-2-papers-temporal-trends-of-heart-failur.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-12-01-2-papers-temporal-trends-of-heart-failur.mp3" length="8844386" type="audio/mpeg"/>
+      <itunes:duration>1105</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Emulating trials in vaccine studies, and ethnicity in heart failure</title>
+      <guid isPermaLink="false">2026-12-01-2-papers-applying-target-trial-emulation</guid>
+      <pubDate>Tue, 01 Dec 2026 14:32:12 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-12-01-2-papers-applying-target-trial-emulation.html</link>
+      <description>A JAMA Network Open scoping review of 79 vaccine target trial emulations finds that most write down the structure of a trial but rarely validate their exposures, outcomes or data, and an English national cohort in JACC finds that non-White patients admitted with heart failure had lower adjusted mortality than White patients. Neither changes practice; the cohort&#x27;s claim that specialist care explains the gap has time-zero and adjustment problems that the review&#x27;s checklist exposes.</description>
+      <content:encoded><![CDATA[<p>A JAMA Network Open scoping review of 79 vaccine target trial emulations finds that most write down the structure of a trial but rarely validate their exposures, outcomes or data, and an English national cohort in JACC finds that non-White patients admitted with heart failure had lower adjusted mortality than White patients. Neither changes practice; the cohort&#x27;s claim that specialist care explains the gap has time-zero and adjustment problems that the review&#x27;s checklist exposes.</p><p><b>Try these first</b></p><p>Attempt every question cold, from memory, before the first listen. Getting them wrong is the point. The answers are in the extracted-facts tables further down.</p>
+<p><strong>Paper 1: target trial emulation in vaccine research (Dai 2026)</strong></p>
+<ol>
+<li>Did a study have to describe itself as a target trial emulation to be included?</li>
+<li>Was clear exposure validation closer to one study in twenty, or one in three?</li>
+<li>Which half of the job did these studies do well: specifying the emulation, or demonstrating that it was valid?</li>
+<li>If you swap an unvaccinated comparator for an active one, what do you gain, and what question are you now answering?</li>
+<li><em>(Retrieval close)</em> How many of the 79 studies had a clearly documented protocol, and what is the one limitation that stops you reading the rest as poor science?</li>
+</ol>
+<p><strong>Paper 2: ethnicity and heart failure outcomes in England (Cannata 2026)</strong></p>
+<ol start="6">
+<li>How was heart failure defined, and was the definition validated?</li>
+<li>What did the authors say earlier evidence on ethnicity and heart failure could not settle?</li>
+<li>Which way did the adjusted hazard ratio point, and why be careful quoting it?</li>
+<li>Did death from infection, the negative control, differ by ethnicity or not?</li>
+<li>Suppose specialist care really explained the survival gap. What should have happened to the ethnicity hazard ratio once they adjusted for it?</li>
+<li><em>(Retrieval close)</em> What was the adjusted hazard ratio for death in Black compared with White patients, and what is the design problem that stops you crediting specialist care for it?</li>
+</ol><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-12-01-2-papers-applying-target-trial-emulation.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-12-01-2-papers-applying-target-trial-emulation.mp3" length="8939269" type="audio/mpeg"/>
+      <itunes:duration>1117</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Myocarditis after mRNA COVID vaccines: primary course vs boosters</title>
+      <guid isPermaLink="false">2026-11-30-2-papers-postmarketing-active-surveillan</guid>
+      <pubDate>Mon, 30 Nov 2026 14:15:21 +0000</pubDate>
+      <link>https://jahuds0n.github.io/commute-papers/notes/2026-11-30-2-papers-postmarketing-active-surveillan.html</link>
+      <description>Two PLOS Medicine self-controlled case series on myocarditis and pericarditis after mRNA COVID-19 vaccination: an Italian multi-region study of the primary course in 12 to 39 year olds (Massari 2022) and an English national study of boosters and prior infection (Stowe 2023). Both find the risk concentrated in the first week in under-40s and larger with Moderna, with the booster signal smaller than the second-dose one, but neither validated its coded outcome.</description>
+      <content:encoded><![CDATA[<p>Two PLOS Medicine self-controlled case series on myocarditis and pericarditis after mRNA COVID-19 vaccination: an Italian multi-region study of the primary course in 12 to 39 year olds (Massari 2022) and an English national study of boosters and prior infection (Stowe 2023). Both find the risk concentrated in the first week in under-40s and larger with Moderna, with the booster signal smaller than the second-dose one, but neither validated its coded outcome.</p><p><b>Try these first</b></p><p>Attempt all of these cold, before the first listen. Getting them wrong is the point. Answers are in the extracted-facts tables further down.</p>
+<p><strong>Paper one (Massari 2022, Italy)</strong></p>
+<ol>
+<li>What counted as a case in this study, and how was it verified?</li>
+<li>Which part of the three-week window held the signal, and which dose and product showed nothing?</li>
+<li>What did the female Moderna result show, and why is that not evidence of safety?</li>
+<li>Suppose you rebuilt this study in Hospital Episode Statistics. Which three features of the outcome definition does this paper lack?</li>
+<li>Close: what was the relative incidence in the first week after a second Moderna dose, and what is the main reason to hold it loosely?</li>
+</ol>
+<p><strong>Paper two (Stowe 2023, England)</strong></p>
+<ol start="6">
+<li>What could this analysis examine that the earlier English one could not?</li>
+<li>Name two ways the English outcome definition is tighter than the Italian one.</li>
+<li>Which vaccine showed the large fall from second dose to booster, and what is the authors' explanation?</li>
+<li>Did prior infection raise or lower the vaccine-associated risk, and which mechanism do the authors say that argues against?</li>
+<li>Why can't the August 2021 sensitivity analysis reassure you about the booster result?</li>
+<li>Close: what was the relative incidence of myocarditis admission in the week after a Moderna booster in the under-forties, and why should you distrust the intervals on the per-million figures?</li>
+</ol><p><a href="https://jahuds0n.github.io/commute-papers/notes/2026-11-30-2-papers-postmarketing-active-surveillan.html">Full show notes, extracted facts and script</a></p>]]></content:encoded>
+      <enclosure url="https://jahuds0n.github.io/commute-papers/audio/2026-11-30-2-papers-postmarketing-active-surveillan.mp3" length="10039544" type="audio/mpeg"/>
+      <itunes:duration>1255</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
