@@ -1,0 +1,546 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Coronary inflammation on plain CT, heart failure delays, CVD burden</title><style>
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e5e5ea;background:#1c1c1e}a{color:#6cb4ff}th,td{border-color:#48484a}}
+table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #c7c7cc;padding:.3rem .55rem;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #8e8e93;margin-left:0;padding-left:1rem}details{margin-top:2rem}
+</style></head><body><h1>Episode: an imaging biomarker and two English linked-record studies — Thursday 03 December 2026</h1>
+<p><strong>Estimated duration:</strong> ~25 min (~3,750 words ÷ 150 wpm) · <strong>Mode:</strong> standard (three papers, each at the bottom of the range) · <strong>Uncertain flags:</strong> 9</p>
+<p>These notes are for before or after the listen, not during.</p>
+<p>Production notes: three papers in one episode (authorised up to three); bridges between paper 1→2 and 2→3. Paperpile links were not available, so DOIs are used where the source gives one. The script contains retrieval gap markers (paragraphs containing only "…"), which the pipeline turns into 4-second silences.</p>
+<h2>Try these first</h2>
+<p>Attempt these cold, before the first listen. Getting them wrong is the point. Answers are in the extracted-facts tables below.</p>
+<p><strong>Paper 1 — noncontrast FAI score (Chan et al.)</strong>
+1. Who were the validation-cohort patients: an asymptomatic screening population, or something else?
+2. Did the noncontrast score do clearly worse than the contrast-based (CCTA) version, or could the authors not separate them?
+3. Was the inflammation signal (per SD of score) strongest in people with zero calcium, or in people with heavy calcification?
+4. Why is the gain in AUC a fairer guide to added value than the headline hazard ratio?
+5. <em>Retrieval close:</em> What was the CAC-adjusted HR for the top decile against the bottom quartile of the NC FAI score, and what feature of the cohort stops you applying it to an asymptomatic patient with CAC = 0?</p>
+<p><strong>Paper 2 — heart failure diagnosis in primary care (Lawson et al.)</strong>
+1. Who is in this cohort, and who can never appear in it?
+2. Which investigation was used least: natriuretic peptide, echo, or specialist referral?
+3. Did primary-care investigation go with better or worse survival, and did that hold for both inpatient and outpatient diagnoses?
+4. Diagnostic lag roughly doubled. What explanation has nothing to do with worse care?
+5. <em>Retrieval close:</em> What was the adjusted HR comparing the worst pathway with the best, and why does it overstate the cost of delay?</p>
+<p><strong>Paper 3 — CVD burden in England 2020–24 (Allara et al.)</strong>
+1. What does this dataset do that hospital-only or regional estimates couldn't?
+2. Between heart failure incidence and heart failure prevalence, which clearly rose?
+3. Name one reason lower MI incidence after the pandemic might not mean fewer heart attacks.
+4. Which rare diagnosis touches your own work, and what odd pattern did it show?
+5. <em>Retrieval close:</em> What was the change in MI incidence after the pandemic, and what is the weakness of its baseline?</p>
+<h2>Re-listen schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Re-listen</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 (+1 day)</td>
+<td>Friday 04 December 2026</td>
+</tr>
+<tr>
+<td>2 (+1 week)</td>
+<td>Thursday 10 December 2026</td>
+</tr>
+<tr>
+<td>3 (+3–4 weeks)</td>
+<td>Thursday 24 – Thursday 31 December 2026</td>
+</tr>
+<tr>
+<td>4 (+2–3 months, year-long retention only)</td>
+<td>Wednesday 03 February – Wednesday 03 March 2027</td>
+</tr>
+</tbody>
+</table>
+<p>Before each re-listen, attempt the questions above from memory. Passive re-listening without a retrieval attempt is low-yield rereading.</p>
+<h2>Papers</h2>
+<hr />
+<blockquote>
+<p>Chan K, Gissler MC, Sobirov I, ... 44 more ..., Antoniades C, ORFAN Consortium. Assessment of coronary inflammatory risk from noncontrast cardiac computed tomography. <em>JAMA Cardiol.</em> 2026; Original Investigation. doi:<a href="https://doi.org/10.1001/jamacardio.2026.5006">10.1001/jamacardio.2026.5006</a></p>
+<p>Lawson CA, Ali MR, McCann GP, ... 12 more ..., Cleland JGF, Khunti K. Health inequalities and trends in heart failure diagnosis in primary care in England, 2000–21: a national retrospective cohort data-linkage study. <em>Lancet Prim Care.</em> 2025;1:100060; Article. doi:<a href="https://doi.org/10.1016/j.lanprc.2025.100060">10.1016/j.lanprc.2025.100060</a></p>
+<p>Allara E, Shi W, Bolton T, ... 14 more ..., Wood AM, Whiteley W. Burden of cardiovascular diseases in England (2020–24): a national cohort using electronic health records data. <em>Lancet Public Health.</em> 2025;10:e943–54; Article. (No DOI in the PDF text or in papers.json, so no link given.)</p>
+</blockquote>
+<hr />
+<h2>Extracted facts</h2>
+<p>Figures marked 🔊 were spoken aloud. Everything else appears here for the first time.</p>
+<h3>Paper 1 — Chan et al., JAMA Cardiol 2026</h3>
+<p><strong>Authors' stated rationale (p. E2):</strong> CAC = 0 "is often deemed reassuring and leads to deferral of statin therapy", yet events often arise from rupture of inflamed, noncalcified plaques that noncontrast CT does not show. In a prior cohort, 42.8% of CV deaths occurred in people with CAC = 0. CCTA-derived FAI score measures coronary inflammation, but applying it in primary prevention "is also constrained by the need for contrast-enhanced CCTA", while CAC is measured on noncontrast CT. The fix: an AI algorithm that derives FAI from noncontrast CT (NC FAI), tested for prognostic value beyond CAC.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Multicentre longitudinal cohort (ORFAN); AI algorithm derived, then externally validated. Observational.</td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>ClinicalTrials.gov NCT05169333; Section 251 (20/CAG/0157); REC 15/SC/0545; STROBE</td>
+</tr>
+<tr>
+<td>Setting / era</td>
+<td>UK NHS hospitals; scans 2010–2021; follow-up to 31 March 2024</td>
+</tr>
+<tr>
+<td>Derivation cohort</td>
+<td>6,818 (median age 61 [51–71]; 52.0% female), 3 hospitals: Liverpool Heart and Chest, Milton Keynes, Newcastle</td>
+</tr>
+<tr>
+<td>Validation cohort</td>
+<td>19,110 🔊 (orientation: "about nineteen thousand"), 10 UK hospitals; median age 56.0 [48.0–64.0]; 48.6% female; consecutive patients with paired NCCT (CAC) + clinically indicated CCTA for suspected CAD; congenital heart disease / transplant excluded</td>
+</tr>
+<tr>
+<td>Follow-up</td>
+<td>Median 6.7 (IQR 4.6–10.0) years 🔊 (orientation: "just under seven years")</td>
+</tr>
+<tr>
+<td>Exposure</td>
+<td>Agatston CAC (0, 1–99, 100–299, ≥300); CCTA FAI score (CaRi-Heart); NC FAI score (research version of CaRi-Heart)</td>
+</tr>
+<tr>
+<td>Outcomes</td>
+<td>Primary: CV mortality. Secondary: MACE (MI, new-onset HF, CV death). From NHS Digital, NICOR, ONS, local records; ORFAN Events Adjudication Committee</td>
+</tr>
+<tr>
+<td>Events</td>
+<td>536 CV deaths; 1,727 MACE</td>
+</tr>
+<tr>
+<td>CAC distribution</td>
+<td>CAC 0: 8,651 (45.2%); CAC 1–99: 5,963 (31.2%)</td>
+</tr>
+<tr>
+<td>Events in CAC &lt; 100</td>
+<td>227 CV deaths (42.3%), 873 MACE (50.8%)</td>
+</tr>
+<tr>
+<td>Events in CAC 0</td>
+<td>89 CV deaths (16.6%), 380 MACE (22.0%)</td>
+</tr>
+<tr>
+<td>Correlation CAC vs FAI</td>
+<td>Spearman ρ 0.25 (CCTA FAI), 0.21 (NC FAI); both P &lt; .001</td>
+</tr>
+<tr>
+<td><strong>Primary-type estimate (spoken)</strong></td>
+<td>NC FAI ≥90th vs &lt;25th percentile, <strong>CAC-adjusted HR 5.69 (95% CI 4.30–7.53)</strong> 🔊 (Fig 1B, p. E5)</td>
+</tr>
+<tr>
+<td>Other HRs, ≥90th vs &lt;25th</td>
+<td>NC FAI unadjusted HR 6.53 (4.94–8.64); CCTA FAI HR 8.01 (6.01–10.7), CAC-adjusted 6.60 (4.93–8.83)</td>
+</tr>
+<tr>
+<td>AUC, CV mortality</td>
+<td>CAC alone 0.76 🔊; NC FAI alone 0.75; CCTA FAI alone 0.77; CAC + NC FAI 0.80 🔊 (ΔAUC 0.04, P &lt; .001); CAC + CCTA FAI 0.81 (Δ 0.05, P &lt; .001); NC vs CCTA not significantly different. No CIs reported.</td>
+</tr>
+<tr>
+<td>HR per SD by CAC stratum (NC FAI, unadjusted)</td>
+<td>0: 1.59 (1.40–1.81); 1–99: 1.28 (1.19–1.38); 100–299: 1.28 (1.17–1.41); ≥300: 1.14 (1.09–1.20); ≥1000: 1.09 (1.02–1.16)</td>
+</tr>
+<tr>
+<td>Same, adjusted (age, sex, HTN, T2D, hyperlipidaemia, smoking)</td>
+<td>CAC 0: NC 1.47 (1.27–1.70); CCTA 1.47 (1.32–1.65)</td>
+</tr>
+<tr>
+<td>CAC 0 group</td>
+<td>44.9% of CV deaths had NC FAI &gt; 75th percentile ("just under half"); CV mortality 1.4 → 4.0 per 1,000 PY for NC FAI &gt; 75th ("nearly three times", hedged); MACE 5.9 → 13.3 per 1,000 PY</td>
+</tr>
+<tr>
+<td>CAC 1–99 group</td>
+<td>44.2% of CV deaths reclassified high or very high by NC FAI (45.7% by CCTA FAI)</td>
+</tr>
+<tr>
+<td>NRI</td>
+<td>CCTA FAI 0.29 (0.22–0.34); NC FAI 0.29 (0.23–0.35) — see UNCERTAIN</td>
+</tr>
+<tr>
+<td>Subgroups (HR per SD, NC FAI)</td>
+<td>All 1.28 (1.24–1.31); age &lt; 50 2.03 (1.76–2.35) vs ≥ 50 1.24 (1.20–1.28); female 1.50 (1.41–1.59) vs male 1.24 (1.20–1.29); statin 1.21 (1.14–1.28) vs none 1.44 (1.38–1.51)</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>Fine-Gray competing risks: minimal impact; consistent for MACE and the individual secondary endpoints; consistent in people without known atherosclerotic disease</td>
+</tr>
+<tr>
+<td>Scanner vendor</td>
+<td>Siemens 88.8% ("nearly nine in ten")</td>
+</tr>
+<tr>
+<td>Funding</td>
+<td>BHF, NIHR Oxford BRC, Innovate UK, NHS-AI Awards, EU MAESTRIA, others; funders had no role</td>
+</tr>
+<tr>
+<td>Conflicts</td>
+<td>Antoniades, Channon, Neubauer, Shirodaria: founders/cofounders/shareholders and/or patent holders in Caristo Diagnostics (CaRi-Heart). Several authors are consultants or advisers to Caristo. Statistical team blinded to image analysis.</td>
+</tr>
+<tr>
+<td>Limitations (authors)</td>
+<td>Symptomatic population with a CCTA indication; NC slice thickness 2–3 mm vs 0.6–0.75 mm on CCTA</td>
+</tr>
+</tbody>
+</table>
+<h3>Paper 2 — Lawson et al., Lancet Prim Care 2025</h3>
+<p><strong>Authors' stated rationale (pp. 1–2):</strong> HF is often diagnosed during unplanned admission, which is associated with poor outcomes. Previous studies of primary-care diagnostic pathways were few, small and regional; two small UK studies existed; "no studies have investigated the association between detailed diagnostic pathways and patient outcomes". It was unclear whether primary-care practice had improved. Fix: national linked CPRD–HES–ONS data over two decades, linking pathways to mortality.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Retrospective cohort, data linkage</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>CPRD GOLD + Aurum linked to HES and ONS; primary care 1985–2021, secondary care/deaths 1997–2021</td>
+</tr>
+<tr>
+<td>Population</td>
+<td>Adults ≥ 18, first HF code (primary care or hospital, any position), 1 Jan 2000 – 31 Mar 2021; ≥ 5 years continuous registration 🔊 (orientation)</td>
+</tr>
+<tr>
+<td>Phenotype</td>
+<td>Codes from WHO ICPC-3, CPRD and ICD-10 browsers, cross-checked with HDR UK Phenotype Library, "validated by clinicians"; lists at github.com/CAL-CVS/THINK-HF. No PPV/sensitivity reported. Diagnosis date = first HF code.</td>
+</tr>
+<tr>
+<td>n</td>
+<td>10,449,677 adults in 1,662 practices → 412,173 new HF diagnoses 🔊 (orientation: "just over four hundred thousand")</td>
+</tr>
+<tr>
+<td>Demographics</td>
+<td>Median age 78.0 (69.0–85.0); 47.1% women; 92.2% White</td>
+</tr>
+<tr>
+<td>Follow-up</td>
+<td>Median 4.9 years (IQR 1.5–10.6)</td>
+</tr>
+<tr>
+<td>Exposures</td>
+<td>Indicators (breathlessness, ankle swelling, fatigue, loop diuretic) up to 5 years before; investigations (NP, echo, specialist review) in 6 months before; location (inpatient = unplanned admission)</td>
+</tr>
+<tr>
+<td>Outcomes</td>
+<td>Primary: 1-year mortality (ONS). Secondary: 5-year mortality</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td>Pathway/mortality analyses restricted to 2015–19 (n = 119,355; with indicators n = 80,824); Royston–Parmar models; complete case; adjusted model n = 75,927</td>
+</tr>
+<tr>
+<td>Prior indicators</td>
+<td>274,228/412,173 (66.5%) ("two thirds")</td>
+</tr>
+<tr>
+<td>Lag (first indicator → dx)</td>
+<td>Median 16.4 mo (1.6–45.7) in 2000–04 → 35.4 mo (6.4–54.7) in 2015–19 ("roughly doubled")</td>
+</tr>
+<tr>
+<td>Inpatient share</td>
+<td>33.9% (2000–04) → 46.8% (2015–19) ("about a third to nearly half")</td>
+</tr>
+<tr>
+<td>Investigations, 2015–19 with indicators (n = 80,824)</td>
+<td>NP 10,079 (12.5%) ("about one in eight"); echo 15,986 (19.8%); specialist 27,804 (34.4%); none 42,302 (52.3%) ("just over half")</td>
+</tr>
+<tr>
+<td>Trends</td>
+<td>NP +1.7%/yr to 2014, then −1.4%/yr; specialist referral +2.3%/yr then +0.9%/yr; echo +2.9%/yr to 2004, then +0.4%/yr; symptom recording 32.5% → 53.6%</td>
+</tr>
+<tr>
+<td>Inequalities (adjusted OR, any investigation)</td>
+<td>Women 0.86 (0.83–0.89); most vs least deprived 0.82 (0.78–0.86); ≥ 4 vs &lt; 4 LTCs 0.78 (0.76–0.81)</td>
+</tr>
+<tr>
+<td>Inequalities (adjusted OR, inpatient dx)</td>
+<td>Women 1.20 (1.17–1.24); most deprived 1.29 (1.23–1.36); ≥ 4 LTCs 1.89 (1.83–1.95)</td>
+</tr>
+<tr>
+<td>Lags by group (loop diuretic users)</td>
+<td>Women 25.9 vs men 13.3 months ("about twice"); most deprived 23.7 vs least 16.2; ≥ 4 LTCs 27.0 vs 4.7</td>
+</tr>
+<tr>
+<td>Practice variation</td>
+<td>ICC 0.51 (NP), 0.74 (echo); after adjustment, ethnicity differences lost significance; sex, deprivation, multimorbidity remained</td>
+</tr>
+<tr>
+<td>1-year mortality, best group</td>
+<td>Outpatient, symptoms only, with pathway: 571/10,469 (5.5%) 🔊</td>
+</tr>
+<tr>
+<td>1-year mortality, worst group</td>
+<td>Inpatient, prior loop diuretic, no pathway: 5,429/16,458 (33.0%) 🔊</td>
+</tr>
+<tr>
+<td><strong>Primary estimate (spoken)</strong></td>
+<td><strong>Adjusted HR 5.29 (95% CI 4.83–5.79)</strong> 🔊 worst vs best group (Table 3, p. 10)</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>&gt; 6 months wait after first loop diuretic: adjusted HR 1.15 (1.10–1.20). Abstract also: absence of investigations 1.89 (1.83–1.95); inpatient diagnosis 2.58 (2.50–2.66) — see UNCERTAIN</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>By coding source; refining primary-care-only group; excluding index-date deaths — associations unchanged</td>
+</tr>
+<tr>
+<td>Funding</td>
+<td>BHF and NIHR; funders had no role</td>
+</tr>
+<tr>
+<td>Conflicts</td>
+<td>Multiple authors report industry fees (AstraZeneca, Boehringer Ingelheim, Novartis, Bayer, etc.)</td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>Protocol approved by CPRD RDG; ethics 21/EM/0265; RECORD checklist. No preregistration stated</td>
+</tr>
+</tbody>
+</table>
+<h3>Paper 3 — Allara et al., Lancet Public Health 2025</h3>
+<p><strong>Authors' stated rationale (pp. e943–e944):</strong> No national, comprehensive, real-time tracking of CVD burden. Hospital- or mortality-only estimates underestimate burden, cover selected conditions, and don't account for subgroups. Regional cohorts may not be nationally representative; consent-based studies are biased. A previous national study of trends stopped in 2019. Fix: whole-population linked EHR for England, 2020–24, across many diagnoses and metrics.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Descriptive whole-population cohort; prespecified protocol (appendix)</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>NHS England SDE via BHF Data Science Centre (CVD-COVID-UK/COVID-IMPACT): GDPPR, HES-APC, ONS deaths, SSNAP, MINAP, NHFA, NACRM, NCHDA</td>
+</tr>
+<tr>
+<td>Period</td>
+<td>1 Jan 2020 – 31 May 2024 (specialist registers to March 2023)</td>
+</tr>
+<tr>
+<td>Population</td>
+<td>Everyone registered with a GP; 57,406,990 in 2024 🔊 (orientation: "about fifty-seven million"); annual 56.1–57.4 million</td>
+</tr>
+<tr>
+<td>Diagnoses</td>
+<td>79 ICD-10 chapter I diagnoses 🔊 (orientation: "nearly eighty"); previously validated code lists where possible; clinicians defined diagnoses by consensus; code at github.com/BHFDSC/CCU072_01</td>
+</tr>
+<tr>
+<td>Metrics</td>
+<td>Incidence; prevalence; 30-day case fatality (all-cause); post-diagnosis 30-day to 1-year rate of MI or ischaemic stroke</td>
+</tr>
+<tr>
+<td>Comparison</td>
+<td>vs Jan–Feb 2020; quasi-Poisson; Bonferroni-adjusted p thresholds; standardised to ONS 2021 Census</td>
+</tr>
+<tr>
+<td>First wave (Mar–Jul 2020)</td>
+<td>MI incidence −22% (−27 to −16) ("about a fifth"); ischaemic stroke −15% (−21 to −8)</td>
+</tr>
+<tr>
+<td><strong>Primary-type estimate (spoken)</strong></td>
+<td><strong>MI incidence, Jun 2023–May 2024 vs baseline: 216.9 vs 245.2 per 100,000 PY, −12% (95% CI −17 to −6), p = 0.0003</strong> 🔊</td>
+</tr>
+<tr>
+<td>Other incidence</td>
+<td>PVD 86.5 vs 97.9, −12% (−21 to −1), p = 0.032; ischaemic stroke +4% (−2 to 11); HF +10% (−4 to 26); AF −7% (−15 to 2)</td>
+</tr>
+<tr>
+<td>Prevalence</td>
+<td>Ischaemic stroke 1.5% → 1.8%, +16% (10–21) ("about a sixth"); HF 0.9% → 1.2%, +25% (17–34) ("about a quarter"); AF 2.8% → 2.9%, +3% (2–5); hypertension 15.9% → 16.2%, +2% (1–3)</td>
+</tr>
+<tr>
+<td>30-day case fatality</td>
+<td>Little change, e.g. MI 13.6% → 14.1%, +4% (−13 to 25); HF 7.6% → 8.0%</td>
+</tr>
+<tr>
+<td>Post-dx MI/stroke rate</td>
+<td>After MI: 18,850 → 21,289 per 100,000 PY, <strong>+13% (5 to 22)</strong> 🔊, p = 0.0023; after ischaemic stroke +15% (7–23); after HF +10% (1–19), p = 0.031</td>
+</tr>
+<tr>
+<td>Myocarditis</td>
+<td>Prevalence 0.03% → 0.04%, +50% (33 to 70) ("about half"); incidence 5.0 → 6.4, +26% (4 to 55); no expected age gradient</td>
+</tr>
+<tr>
+<td>Ethnicity (MI incidence aRR vs White British)</td>
+<td>Bangladeshi 1.81 (1.65–1.98); Pakistani 1.72 (1.63–1.81) ("roughly three quarters higher"); Chinese lower risk across several diagnoses</td>
+</tr>
+<tr>
+<td>Region</td>
+<td>Higher HF incidence in Midlands, ischaemic stroke in South, PVD in North</td>
+</tr>
+<tr>
+<td>External comparison</td>
+<td>Crude ischaemic stroke incidence 2021: 340.1–373.8 per 100,000 vs GBD age-adjusted 92.2 (77.24–109.8) ("roughly four times")</td>
+</tr>
+<tr>
+<td>Limitations (authors)</td>
+<td>Diagnosis vs true disease; no measures of diagnostic effort; recurrent vs incident events; 30-day fatality includes deaths &lt; 24 h; residual confounding; GDPPR denominator ~7% over ONS; short pre-pandemic baseline; England only; no causal inference</td>
+</tr>
+<tr>
+<td>Funding</td>
+<td>BHF Data Science Centre (HDR UK); funder had no role</td>
+</tr>
+<tr>
+<td>Ethics</td>
+<td>20/NE/0161</td>
+</tr>
+</tbody>
+</table>
+<h2>Not reported</h2>
+<p><strong>Paper 1</strong>
+- 🔊 Confidence intervals for AUC values or ΔAUC (only P &lt; .001)
+- 🔊 Calibration of the CAC + FAI models
+- Loss to follow-up / completeness of outcome ascertainment (main text)
+- Number screened and excluded (eFigure 1, supplement not available)
+- NC FAI performance and agreement statistics in the derivation cohort (supplement)
+- Treatment changes after the scan (e.g. statin initiation in response to CAC)
+- Absolute risks at a fixed horizon (only rates per 1,000 person-years)</p>
+<p><strong>Paper 2</strong>
+- 🔊 Validation of the HF case definition against a reference standard (PPV/sensitivity)
+- 🔊 Ejection fraction / HF phenotype
+- Investigations performed during hospital admission
+- Indication for loop diuretic prescriptions
+- Number excluded for &lt; 5 years' registration (appendix p 7, not available)
+- Loss to follow-up / transfer out
+- Prospective registration of the protocol</p>
+<p><strong>Paper 3</strong>
+- 🔊 Accuracy (PPV etc.) of the code lists in this dataset
+- 🔊 Measures of diagnostic effort, e.g. testing volumes
+- Separation of recurrent from incident events in the post-diagnosis outcome
+- Cause of death in 30-day case fatality (all-cause only)
+- Number of people excluded by eligibility criteria (appendix)
+- DOI (not in PDF text)</p>
+<h2>Flagged as uncertain</h2>
+<p><strong>Paper 1</strong>
+1. <strong>HR adjustment label (pp. E4–E5).</strong> The text attributes HR 8.01 (CCTA) and 6.53 (NC) to "after adjusting for CAC score". Figure 1 labels these as unadjusted and gives CAC-adjusted AHRs of 6.60 and 5.69. <em>Spoken:</em> the figure's 5.69, with a spoken hedge.
+2. <strong>CAC = 0 rate comparator (pp. E1, E6).</strong> "CV mortality rates increased from 1.4 to 4.0 per 1000 person-years for those with NC FAI score above the 75th percentile". The comparator group is not stated explicitly (presumably ≤ 75th percentile). <em>Hedged</em> as "nearly three times… I'd check the comparator".
+3. <strong>NRI population (p. E6).</strong> The NRI of 0.29 follows a sentence about the no-plaque subgroup. Unclear whether it applies to that subgroup or to the whole cohort. <em>Omitted.</em>
+4. <strong>Independence of derivation and validation hospitals (p. E2).</strong> Described as an "independent" cohort from "10 geographically separate hospitals". It is not explicit that the 3 derivation hospitals were excluded. <em>Omitted.</em></p>
+<p><strong>Paper 2</strong>
+5. <strong>Duplicate estimate (pp. 1, 6, 8).</strong> 1.89 (1.83–1.95) is given both as the HR for absence of primary-care investigations → mortality (abstract, p. 8) and as the OR for ≥ 4 LTCs → inpatient diagnosis (p. 6). One may be a transcription error. The reference groups for the 1.89 and 2.58 HRs are not given in the main text. <em>Omitted.</em></p>
+<p><strong>Paper 3</strong>
+6. <strong>Ethnicity HF aRRs (p. e949).</strong> 1.67 (1.33–2.10) for Bangladeshi and 1.69 (1.50–1.90) for Pakistani people sit in the post-diagnosis-rate paragraph, but the sentence refers to "heart failure diagnosis". The metric is unclear. <em>Omitted.</em>
+7. <strong>Bonferroni threshold.</strong> The analysis-dependent Ntests is not stated in the main text, so it is unclear whether the abstract's p = 0.031 (HF post-dx) and p = 0.032 (PVD incidence) clear it. <em>Hedged</em> ("look unlikely to clear it… check").
+8. <strong>"After the pandemic" window for post-diagnosis rates.</strong> The text (p. e944) says "until May, 2022", but the Table 2 header says June 2022 to May 2023. <em>Script</em> does not state the window.
+9. <strong>GBD comparison (p. e952).</strong> Crude vs age-adjusted is not like-for-like. <em>Hedged</em> in script ("roughly four times… part is crude against adjusted").</p>
+<h2>Key quotations</h2>
+<p><strong>Chan et al. 2026</strong>
+- "zero CAC score is often deemed reassuring and leads to deferral of statin therapy" — <a href="https://doi.org/10.1001/jamacardio.2026.5006">Chan 2026, p. E2</a>
+- "the study population comprised symptomatic individuals with clinical indication for CCTA" — <a href="https://doi.org/10.1001/jamacardio.2026.5006">Chan 2026, p. E9</a>
+- "should be interpreted as a risk-enhancing factor" — <a href="https://doi.org/10.1001/jamacardio.2026.5006">Chan 2026, p. E1</a></p>
+<p><strong>Lawson et al. 2025</strong>
+- "To date, no studies have investigated the association between detailed diagnostic pathways and patient outcomes." — <a href="https://doi.org/10.1016/j.lanprc.2025.100060">Lawson 2025, p. 2</a>
+- "the true scale of missed or delayed diagnosis could be worse than our data suggest" — <a href="https://doi.org/10.1016/j.lanprc.2025.100060">Lawson 2025, p. 10</a></p>
+<p><strong>Allara et al. 2025</strong> (no DOI available; page cited as plain text)
+- "we use the term diagnosis rather than disease, to reflect biases and disruptions in services that obscure estimation of underlying disease burden" — Allara 2025, p. e944
+- "given study design, we could not infer causation for any of the temporal trends observed" — Allara 2025, p. e953</p>
+<h2>Worth reading next</h2>
+<blockquote>
+<p>Chan K, Wahome E, Tsiachristas A, et al; ORFAN Consortium. Inflammatory risk and cardiovascular events in patients without obstructive coronary artery disease: the ORFAN multicentre, longitudinal cohort study. <em>Lancet.</em> 2024;403(10444):2606–2618; Article. doi:<a href="https://doi.org/10.1016/S0140-6736(24)00596-8">10.1016/S0140-6736(24)00596-8</a></p>
+</blockquote>
+<p>The parent CCTA-FAI evidence that paper 1 builds on. Read it to judge how much of the noncontrast result is borrowed credibility.</p>
+<blockquote>
+<p>Koudstaal S, Pujades-Rodriguez M, Denaxas S, et al. Prognostic burden of heart failure recorded in primary care, acute hospital admissions, or both: a population-based linked electronic health record cohort study in 2.1 million people. <em>Eur J Heart Fail.</em> 2017;19:1119–27; Article.</p>
+</blockquote>
+<p>The source-of-coding approach that paper 2 borrows for its sensitivity analysis. Directly relevant to HF phenotype validation.</p><details><summary>Spoken script</summary><p>This episode covers a coronary inflammation score read from computed tomography, and two studies built on linked English health records. The first, in JAMA Cardiology, claims that inflammation read off a plain calcium scan predicts cardiovascular death beyond the calcium score, most of all when that score is zero. The second, in the Lancet Primary Care, finds that most people with heart failure had warning signs in general practice, and few were tested. The third, in the Lancet Public Health, finds heart attack diagnoses in England still below pre-pandemic levels. None of them changes practice yet.</p>
+<p>Paper one: coronary inflammation from a noncontrast scan.</p>
+<p>A zero calcium score often ends the statin conversation for someone at low or borderline risk. The authors think that reassurance goes too far. A large share of cardiovascular deaths happen in people with zero or minimal calcium, and the plaques that rupture are often uncalcified and inflamed. Their fat attenuation index score detects that inflammation, but only on a contrast C-T coronary angiogram. Calcium scoring is done without contrast. So they trained an artificial intelligence model to read the same signal off the plain calcium scan.</p>
+<p>This is an observational cohort from the Oxford Risk Factor and Non-Invasive Imaging study. The noncontrast model was developed in patients from a handful of English hospitals. It was then tested in a separate validation cohort drawn from hospitals across the U-K. Everyone in that cohort had a clinically indicated C-T coronary angiogram for suspected coronary disease between twenty ten and twenty twenty-one, paired with a noncontrast calcium scan. That came to about nineteen thousand people, followed for a median of just under seven years.</p>
+<p>The primary outcome was cardiovascular death. Events came from national N-H-S and death registration records, and an adjudication committee reviewed them. Major adverse cardiovascular events were the secondary outcome. The comparison is the calcium score alone against the calcium score plus the F-A-I score, measured either on the contrast scan or on the plain one. Added value was judged by discrimination, reclassification and net benefit, with adjustment for the usual clinical risk factors.</p>
+<p>Hold on to one detail before the results. Who were these people: an asymptomatic screening population, or something else?</p>
+<p>…</p>
+<p>Something else. These were symptomatic patients referred for a coronary angiogram on clinical grounds, and every one of them also had the contrast scan. That matters later.</p>
+<p>Now the findings. Calcium and inflammation were only modestly correlated, which is the premise of the whole idea. The noncontrast score then did roughly what the contrast score did. Both separated people by risk of cardiovascular death on top of their calcium score, and the gradient was steep.</p>
+<p>Here is the number everyone will quote. Compare the top tenth of the noncontrast score with the bottom quarter, adjusting for calcium. The hazard ratio for cardiovascular death was five point six nine, with a ninety-five percent confidence interval from four point three zero to seven point five three. That is the calcium-adjusted value from the paper's survival plot. The main text pins a slightly larger, unadjusted figure to the same claim, so check which one you repeat.</p>
+<p>On discrimination, the calcium score alone gave an area under the curve of zero point seven six. Adding the noncontrast score took it to zero point eight zero. The paper doesn't report a confidence interval for either value, or for the gain. It doesn't report calibration either, so you can't tell whether predicted risks match observed ones.</p>
+<p>Quick one. Did the noncontrast score do clearly worse than the contrast-based version, or could the authors not separate them?</p>
+<p>…</p>
+<p>They couldn't separate them. The difference between the two versions was not statistically significant. On its own, each performed about as well as the calcium score on its own.</p>
+<p>The pattern held for major adverse cardiovascular events, and in a competing-risks analysis. It was consistent across age, sex, ethnicity and statin use, and it looked strongest in younger people and in women.</p>
+<p>The part the authors lean on hardest is the zero-calcium group, which was nearly half the cohort. Per unit of score, the inflammation signal was strongest there. It was weakest in the most heavily calcified arteries. Among people with zero calcium who died of cardiovascular causes, just under half had a noncontrast score in the top quarter. In that top quarter, the cardiovascular death rate was nearly three times the rate below it. I'd check the comparator group for that one, because the paper's wording is loose.</p>
+<p>Before moving on. Was the inflammation signal strongest in people with zero calcium, or in people with heavy calcification?</p>
+<p>…</p>
+<p>Zero calcium. The association per unit of score fell as calcium rose, and it was weakest in the most heavily calcified group.</p>
+<p>What to watch for when you read it in full.</p>
+<p>Start with the population. These were symptomatic patients with a clinical reason for contrast angiography. The authors say so, and they say the noncontrast score still needs testing in asymptomatic primary prevention. That is exactly the group in which a zero calcium score decides statins.</p>
+<p>Then the conflicts. Several senior authors are founders, shareholders or patent holders of the company that sells the F-A-I software. The noncontrast score runs on a research version of that company's device. The statistical team was blinded to the image analysis, and the funders had no role. Even so, this needs replication by a group with no stake in the result.</p>
+<p>There is a technical caveat too. Calcium scans are reconstructed in much thicker slices than angiograms, so the fat measurement is coarser. The model coped in this cohort, but nearly nine in ten scans came from a single scanner vendor.</p>
+<p>And keep the headline hazard ratio in proportion. Comparing the top tenth with the bottom quarter of any continuous score will look dramatic. The gain in area under the curve is a fairer measure of added value. That gain was modest, and it came without an interval or calibration.</p>
+<p>Why is the gain in area under the curve a fairer guide to added value than the hazard ratio everyone will quote?</p>
+<p>…</p>
+<p>Because the hazard ratio compares the two extremes of a continuous score. That always looks large. The gain in discrimination covers everyone, and it was modest.</p>
+<p>The transfer to your own work is limited. This is an imaging biomarker, not a phenotype, and nothing here could be rebuilt from coded routine data.</p>
+<p>Before the next paper. What was the calcium-adjusted hazard ratio for the top tenth against the bottom quarter of the noncontrast score? And what feature of the cohort stops you applying it to an asymptomatic patient with zero calcium?</p>
+<p>…</p>
+<p>Five point six nine, with a confidence interval from four point three zero to seven point five three. And the cohort was symptomatic patients referred for angiography, not a screening population. It's worth watching, but it isn't practice-changing until someone independent tests it in primary prevention.</p>
+<p>The next paper is unrelated in topic. It leaves imaging for coded routine data, in the kind of linked English records you work with yourself.</p>
+<p>Paper two: how heart failure gets diagnosed in English general practice.</p>
+<p>When someone in general practice is breathless with swollen ankles, the guideline route is a natriuretic peptide test, then echo and specialist review. Many people never follow that route. The authors say earlier studies of primary care diagnostic pathways were few, small and regional. They also say none had linked the detailed pathway to what happened to patients afterwards. So they traced the steps before diagnosis across two decades of national linked records, and tied them to mortality.</p>
+<p>This is a retrospective cohort in the Clinical Practice Research Datalink, linked to Hospital Episode Statistics and to Office for National Statistics death registrations. The cohort is adults with a first heart failure code in primary care or hospital, in any diagnostic position, from January two thousand to March twenty twenty-one. That gave just over four hundred thousand new diagnoses. People needed five years of continuous registration before diagnosis, and the lookback for warning signs used that same window.</p>
+<p>Warning signs meant recorded breathlessness, ankle swelling or fatigue, or a loop diuretic prescription. Investigations meant a natriuretic peptide test, an echo or a specialist referral in the half-year before diagnosis. A diagnosis counted as inpatient if it came from an unplanned admission. The primary outcome was death within a year of diagnosis, from linked death records. The pathway and mortality analyses were restricted to diagnoses from twenty fifteen to twenty nineteen, before COVID.</p>
+<p>The code lists are public. They were cross-checked against a national phenotype library and reviewed by clinicians. The paper doesn't report any validation of the heart failure case definition against a reference standard, such as a positive predictive value.</p>
+<p>Think about the denominator. Who is in this cohort, and who can never appear in it?</p>
+<p>…</p>
+<p>Only people who eventually got a heart failure code. Anyone with warning signs who was never diagnosed is invisible. That includes people on loop diuretics who died undiagnosed. The authors acknowledge this, and say the true scale of missed diagnosis could be worse than their data suggest.</p>
+<p>Now the findings. Two thirds of people had a recorded warning sign before diagnosis, and investigation in primary care was thin. Among those with warning signs in the later period, just over half had no natriuretic peptide test, echo or referral recorded at all. The natriuretic peptide test is the guideline first step. It was recorded in only about one in eight.</p>
+<p>Which of the three investigations was used least: the natriuretic peptide test, the echo, or specialist referral?</p>
+<p>…</p>
+<p>The natriuretic peptide test, at about one in eight. Specialist referral was the most common route.</p>
+<p>Over two decades, things got worse rather than better. The median lag from first warning sign to diagnosis roughly doubled. The share of diagnoses made as inpatients rose from about a third to nearly half. Natriuretic peptide testing rose until twenty fourteen and then declined.</p>
+<p>The inequalities run one way. Women, people in the most deprived areas and people with many long-term conditions were less likely to be investigated. They were also more likely to be diagnosed as inpatients. Among people started on a loop diuretic, women waited about twice as long as men for a diagnosis. Variation between practices was large, especially for echo. After allowing for it, the ethnic differences in testing lost significance, but the gaps by sex, deprivation and multimorbidity remained.</p>
+<p>Then the primary outcome. One-year mortality was lowest in outpatients who had symptoms only and an investigation in primary care, at five point five percent. It was highest in inpatients who had been on a loop diuretic with no investigation, at thirty-three percent. The adjusted hazard ratio comparing those two groups was five point two nine, with a ninety-five percent confidence interval from four point eight three to five point seven nine. Waiting more than half a year after a first loop diuretic also went with modestly higher mortality, with a narrow interval clear of no effect. The paper doesn't report ejection fraction, so it can't say which heart failure phenotypes sit in either group.</p>
+<p>Did investigation in primary care go with better or worse survival, and did that hold for both inpatient and outpatient diagnoses?</p>
+<p>…</p>
+<p>Better survival, in both settings. Within each setting, people with an investigation started in primary care did better than those without.</p>
+<p>What to watch for. The big one is the mortality comparison. The groups were defined by events before diagnosis. That sorts people by how sick and frail they already were. An emergency admission after years on a diuretic is not comparable to a breathless outpatient who got an echo. Adjustment for comorbidities and drugs helps, but it can't fix that. The authors read the gap as the cost of delay. That's a reasonable hypothesis, but this design can't separate it from confounding by severity.</p>
+<p>Then the trend in lag time. Recording of heart failure symptoms in primary care rose substantially over the same years. If symptoms are coded earlier and more often, the measured lag lengthens with no change in care.</p>
+<p>The lag from warning sign to diagnosis roughly doubled. What explanation for that has nothing to do with worse care?</p>
+<p>…</p>
+<p>Better recording. Symptom coding in primary care rose over the period, so warning signs get logged earlier. The measured lag then lengthens, even if care stays the same.</p>
+<p>For your own work, this is a phenotype paper underneath. The case definition accepts a heart failure code in any position, from either setting. It uses loop diuretics as a proxy for symptoms. The authors note that loop diuretics are also used for resistant hypertension and for renal or liver disease. Their sensitivity analysis found that codes recorded only in primary care still carried high mortality. They read that as evidence the codes capture real disease. That is construct support, not validation.</p>
+<p>Before the last paper. What was the adjusted hazard ratio comparing the worst pathway with the best, and why does it overstate the cost of delay?</p>
+<p>…</p>
+<p>Five point two nine, from four point eight three to five point seven nine. That compares inpatients on a loop diuretic with no investigation against investigated outpatients with symptoms only. It overstates delay because those groups already differed in severity. The solid finding is descriptive: most people with warning signs are not tested. It's a useful national audit, not a practice change.</p>
+<p>The last paper is related to this one. It uses linked English records at a far larger scale, and it meets the same problem: a coded diagnosis measures diagnostic activity as well as disease.</p>
+<p>Paper three: the burden of cardiovascular disease in England, through and after the pandemic.</p>
+<p>Service planners need to know whether the pandemic changed the amount of cardiovascular disease, and its distribution. The authors say existing estimates can't answer that. Hospital or death records alone underestimate burden. Regional cohorts aren't nationally representative, and studies that need consent are biased. A recent national study stopped in twenty nineteen. So they linked whole-population records for England across primary care, hospital, death and specialist registries.</p>
+<p>This is a descriptive national cohort in N-H-S England's secure data environment, run through the British Heart Foundation Data Science Centre. It linked G-P records, hospital admissions and death registrations. It added the national audits for stroke, heart attack, heart failure, cardiac rhythm management and congenital heart disease. The population was everyone registered with a G-P, about fifty-seven million people, from January twenty twenty to May twenty twenty-four. They defined nearly eighty cardiovascular diagnoses, used previously validated code lists where they could, and followed a prespecified protocol. The paper doesn't report how accurate those code lists are in this dataset.</p>
+<p>For each diagnosis they estimated incidence, prevalence, thirty-day case fatality, and the rate of heart attack or ischaemic stroke between a month and a year after diagnosis. Each was compared with a baseline of January and February twenty twenty. Subgroup estimates were adjusted for age, sex, ethnicity, deprivation, region and long-term conditions.</p>
+<p>Before the results. What does this dataset do that hospital-only or regional estimates couldn't?</p>
+<p>…</p>
+<p>It covers the whole population of England, without consent bias. And it adds primary care and specialist registries to hospital and death records. That catches diagnoses those sources miss.</p>
+<p>The findings. During the first wave, from March to July twenty twenty, most cardiovascular diagnoses fell. Myocardial infarction incidence dropped by about a fifth. Most diagnoses rebounded, but myocardial infarction and peripheral vascular disease did not. In the year to May twenty twenty-four, myocardial infarction incidence was twelve percent lower than the pre-pandemic baseline, with a ninety-five percent confidence interval from seventeen percent lower to six percent lower.</p>
+<p>Prevalence moved more than incidence. Heart failure prevalence was about a quarter higher than at baseline, and ischaemic stroke prevalence about a sixth higher. Heart failure incidence rose too, but its interval crossed no change.</p>
+<p>Between heart failure incidence and heart failure prevalence, which one clearly rose?</p>
+<p>…</p>
+<p>Prevalence, by about a quarter. The rise in incidence had an interval that crossed no change.</p>
+<p>Thirty-day case fatality barely moved for the common diagnoses. The rate of heart attack or stroke in the year after diagnosis did go up. After a myocardial infarction it was thirteen percent higher than at baseline, with an interval from five to twenty-two percent.</p>
+<p>Burden was higher in older people, men, people in deprived areas and people with more long-term conditions. Ethnicity mattered in specific ways. Adjusted myocardial infarction incidence was roughly three quarters higher in people of Bangladeshi and Pakistani ethnicity than in White British people. People of Chinese ethnicity had lower rates of several diagnoses. Regional patterns were clear too, with more heart failure in the Midlands and more peripheral vascular disease in the North.</p>
+<p>What to watch for. The authors say it themselves: this measures diagnoses, not disease. Lower myocardial infarction incidence could mean fewer infarcts. It could also mean fewer people presenting, fewer troponins sent, or deaths at home before any diagnosis. The paper has no measure of diagnostic effort, such as testing volumes, so it can't tell those apart. The authors also say no causal claim is possible.</p>
+<p>Name one reason that lower myocardial infarction incidence after the pandemic might not mean fewer heart attacks.</p>
+<p>…</p>
+<p>Any of these: fewer people presenting, less testing, or deaths at home before diagnosis. The data record diagnoses, not events.</p>
+<p>The baseline is short. Every change is measured against January and February twenty twenty, a brief and seasonal window.</p>
+<p>Multiplicity is real, with nearly eighty diagnoses, several metrics and many subgroups. The authors used a Bonferroni threshold. Some changes highlighted in the abstract have p-values that look unlikely to clear it. Check which ones survive.</p>
+<p>The external comparison is striking. Their crude ischaemic stroke incidence was roughly four times the age-adjusted Global Burden of Disease estimate for the same year. Part of that is crude against adjusted, and part is broader ascertainment. The authors say the reasons are unclear.</p>
+<p>For your own work, myocarditis is in the main tables. Its prevalence rose by about half, on a very small base. Its incidence also didn't climb with age the way most diagnoses did. The authors suggest that may reflect less diagnostic effort in older adults.</p>
+<p>Which rare diagnosis here touches your own work, and what odd pattern did it show?</p>
+<p>…</p>
+<p>Myocarditis. Prevalence rose by about half on a tiny base, and incidence didn't rise with age, possibly because older adults are investigated less.</p>
+<p>Last one for this paper. What was the change in myocardial infarction incidence after the pandemic, and what is the weakness of the baseline it's measured against?</p>
+<p>…</p>
+<p>Twelve percent lower, from seventeen percent lower to six percent lower. The baseline is only January and February twenty twenty, and the measure is diagnoses rather than disease. It's a valuable resource that can be updated, but it describes rather than explains, and it changes no practice.</p>
+<p>Where they land. The inflammation score is promising, commercially entangled, and untested where it would matter most, in asymptomatic people with zero calcium. The heart failure paper is a sturdy description of under-investigation, attached to a mortality comparison that confounding by severity could explain much of. The burden paper is a national resource whose trends describe diagnostic activity as much as disease. Of the three, the heart failure audit is the firmest evidence, because its main claim is descriptive. The two record-based papers share a lesson: a code marks the moment the system noticed, not the onset of disease. If you use either dataset, read the published code lists before the results.</p></details></body></html>

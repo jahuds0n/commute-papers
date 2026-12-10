@@ -1,0 +1,590 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Finding heart failure in health records: NYU algorithms and PULSE</title><style>
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e5e5ea;background:#1c1c1e}a{color:#6cb4ff}th,td{border-color:#48484a}}
+table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #c7c7cc;padding:.3rem .55rem;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #8e8e93;margin-left:0;padding-left:1rem}details{margin-top:2rem}
+</style></head><body><h1>Episode: two papers on finding heart failure in routine health records — Tuesday 8 December 2026</h1>
+<p><strong>Estimated duration:</strong> about 22 minutes (roughly 3,300 words at 150 wpm, plus 11 retrieval gaps of 4 seconds) · <strong>Mode:</strong> standard · <strong>Uncertain flags:</strong> 10</p>
+<p>These notes are for before or after the listen, not during. Reading along while listening duplicates the audio and costs retention.</p>
+<h2>Try these first</h2>
+<p>Attempt all of these cold, before the first listen. Getting them wrong is the point. Answers are in the extracted-facts tables further down, so you have to scroll to check.</p>
+<p><strong>Paper 1 — Blecker 2016</strong></p>
+<ol>
+<li>What did the authors say earlier work on real-time heart failure identification had failed to provide?</li>
+<li>The models were trained on the discharge code. Against physician review, was that code's weakness sensitivity or specificity?</li>
+<li>Did adding free text mainly improve positive predictive value, or sensitivity?</li>
+<li>The chart-review reference standard shares components with the algorithms it judges. Which way does that push the reported accuracy: flattering or harsh?</li>
+<li>If you copied their stratified sampling scheme for a cardiomyopathy code list, which stratum would you most want to audit?</li>
+<li>(Close) What was the sensitivity of the problem list against chart review, what did the best model reach, and what feature of the reference standard would stop you quoting either with confidence?</li>
+</ol>
+<p><strong>Paper 2 — Bellanca 2023 (PULSE)</strong></p>
+<ol start="7">
+<li>Where did the heart failure diagnosis come from, and where did the subtype come from? Same sources or different?</li>
+<li>Incidence went up, and the authors call a true increase the most likely reason. What other explanation do they themselves offer?</li>
+<li>Which way did the HFrEF/HFpEF ratio go when they relied on measured ejection fraction alone?</li>
+<li>If you defined a CPRD cohort by requiring a recorded ejection fraction, what kind of patient does this paper predict you would lose?</li>
+<li>(Close) What happened to incidence between 2015 and 2019, and what single fact about the case definition limits how you read it?</li>
+</ol>
+<h2>Re-listen schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Re-listen</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 (+1 day)</td>
+<td>Wednesday 9 December 2026</td>
+</tr>
+<tr>
+<td>2 (+1 week)</td>
+<td>Tuesday 15 December 2026</td>
+</tr>
+<tr>
+<td>3 (+3–4 weeks)</td>
+<td>Tuesday 5 January 2027</td>
+</tr>
+<tr>
+<td>4 (+2–3 months, year-long retention only)</td>
+<td>Tuesday 2 March 2027</td>
+</tr>
+</tbody>
+</table>
+<p>Before each re-listen, attempt the questions above from memory. Passive re-listening without a retrieval attempt is low-yield rereading.</p>
+<h2>Papers</h2>
+<hr />
+<blockquote>
+<p>Blecker S, Katz SD, Horwitz LI, ... 2 more ..., Gold A, Sontag D. Comparison of approaches for heart failure case identification from electronic health record data. <em>JAMA Cardiol.</em> 2016;1(9):1014–1020. Retrospective single-centre algorithm development and validation study (read from the HHS Public Access author manuscript). doi:<a href="https://doi.org/10.1001/jamacardio.2016.3236">10.1001/jamacardio.2016.3236</a></p>
+</blockquote>
+<p><a href="https://doi.org/10.1001/jamacardio.2016.3236">Blecker 2016</a></p>
+<blockquote>
+<p>Bellanca L, Linden S, Farmer R. Incidence and prevalence of heart failure in England: a descriptive analysis of linked primary and secondary care data – the PULSE study. <em>BMC Cardiovasc. Disord.</em> 2023;23:374. Descriptive non-interventional cohort study. doi:<a href="https://doi.org/10.1186/s12872-023-03337-1">10.1186/s12872-023-03337-1</a></p>
+</blockquote>
+<p><a href="https://doi.org/10.1186/s12872-023-03337-1">Bellanca 2023</a></p>
+<hr />
+<p>Paperpile links were not available to the pipeline; the links above are DOIs taken from the PDFs (<code>papers.json</code> had no DOI for either paper).</p>
+<h2>Extracted facts</h2>
+<p>Figures marked <strong>[SPOKEN]</strong> were said aloud as digits. Everything else was characterised in words or left here.</p>
+<h3>Paper 1 — Blecker 2016</h3>
+<p><strong>Authors' stated rationale (p. 2).</strong> Real-time identification of inpatients with heart failure is needed for quality improvement, registries and decision support. Problem lists "are often incomplete". Earlier real-time identification studies "relied on a small number of clinical factors and have had mixed success". Machine learning on free text may be more accurate but is harder to implement. "Head-to-head comparisons of the accuracy of different approaches to cohort identification are lacking", and are needed so health systems can judge whether the extra accuracy is worth the complexity. Their fix: build five algorithms of increasing complexity and compare them, prioritising high PPV to minimise false positives.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Retrospective algorithm development and validation study; random 75% development / 25% validation split of hospitalisations</td>
+</tr>
+<tr>
+<td>Setting, era</td>
+<td>Single academic centre: NYU Langone Medical Center, New York; Epic EHR. Admitted on or after 1 Jan 2013, discharged by 28 Feb 2015</td>
+</tr>
+<tr>
+<td>Unit of analysis</td>
+<td>Hospitalisations, not patients</td>
+</tr>
+<tr>
+<td>Population</td>
+<td>Adults ≥18. Excluded: stays &lt;24 hours, obstetrics, died in hospital, discharged to hospice</td>
+</tr>
+<tr>
+<td>n</td>
+<td>47,119 hospitalisations <strong>[SPOKEN as "about forty-seven thousand"]</strong>; 315 sampled for initial chart review; 35,114 development; 11,690 validation</td>
+</tr>
+<tr>
+<td>HF by discharge diagnosis</td>
+<td>6,549 (13.9%) any position; 1,214 (2.6%) principal</td>
+</tr>
+<tr>
+<td>Prediction time</td>
+<td>Variables present up to the second midnight of the hospitalisation</td>
+</tr>
+<tr>
+<td>Algorithm 1</td>
+<td>Heart failure on the problem list</td>
+</tr>
+<tr>
+<td>Algorithm 2</td>
+<td>Any one of: HF on problem list; inpatient oral or IV loop diuretic; BNP (NT-proBNP assay) ≥500 pg/ml</td>
+</tr>
+<tr>
+<td>Algorithm 3</td>
+<td>Logistic regression, 30 structured data elements (demographics, labs, vitals, problem-list diagnoses, HF medications, prior discharge diagnoses, indicator of echocardiogram). EF not included because not structured</td>
+</tr>
+<tr>
+<td>Algorithm 4</td>
+<td>L1-regularised logistic regression on free text (admission notes, progress notes, echo reports, chest imaging reports, consult notes); 1,118 elements in final model</td>
+</tr>
+<tr>
+<td>Algorithm 5</td>
+<td>L1-regularised logistic regression on structured plus unstructured data; 947 elements</td>
+</tr>
+<tr>
+<td>Reference standard 1 (training label and first validation)</td>
+<td>ICD-9 heart failure discharge diagnosis code in any position. Against physician review of 315 charts: sensitivity 71.4%, specificity 98.7% (spoken as "missed more than a quarter"; 100 − 71.4 = 28.6%)</td>
+</tr>
+<tr>
+<td>Reference standard 2</td>
+<td>Physician chart review, ARIC criteria (acute decompensated or chronic stable HF). Stratified per Wright et al.: group 1 = discharge HF code + loop diuretic + echocardiogram (PPV 94% from earlier chart review); group 2 = absence of these characteristics (NPV 99% from earlier chart review); group 3 = the rest, from which 100 algorithm-positive and 100 algorithm-negative hospitalisations were sampled per algorithm, "reviewed by a physician", then weighted and combined with groups 1 and 2</td>
+</tr>
+<tr>
+<td>Inter-rater agreement</td>
+<td>Two physicians, 50 overlapping charts, kappa 0.86; disagreements adjudicated by a third</td>
+</tr>
+<tr>
+<td>Thresholds for algorithms 3–5</td>
+<td>Cutoffs set in the development set to fix PPV at 0.8 against discharge diagnosis</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table 2 (p. 14) — performance. No confidence intervals reported for any cell.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Dev AUC</th>
+<th>Dev sens</th>
+<th>Dev PPV</th>
+<th>Val AUC</th>
+<th>Val sens (vs discharge dx)</th>
+<th>Val PPV (vs discharge dx)</th>
+<th>Sens (vs chart review)</th>
+<th>PPV (vs chart review)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Problem list</td>
+<td>–</td>
+<td>0.53</td>
+<td>0.95</td>
+<td>–</td>
+<td>0.52</td>
+<td>0.96</td>
+<td><strong>0.40 [SPOKEN]</strong></td>
+<td>0.96</td>
+</tr>
+<tr>
+<td>2 Any of three</td>
+<td>–</td>
+<td>0.85</td>
+<td>0.56</td>
+<td>–</td>
+<td>0.84</td>
+<td>0.58</td>
+<td>0.77</td>
+<td>0.64</td>
+</tr>
+<tr>
+<td>3 Structured LR</td>
+<td>0.959</td>
+<td>0.78</td>
+<td>0.80</td>
+<td>0.953</td>
+<td>0.76</td>
+<td>0.80</td>
+<td><strong>0.68 [SPOKEN]</strong></td>
+<td>0.90</td>
+</tr>
+<tr>
+<td>4 Free text</td>
+<td>0.988</td>
+<td>0.92</td>
+<td>0.80</td>
+<td>0.969</td>
+<td>0.84</td>
+<td>0.80</td>
+<td>0.77</td>
+<td>0.88</td>
+</tr>
+<tr>
+<td>5 Structured + free text</td>
+<td>0.990</td>
+<td>0.93</td>
+<td>0.80</td>
+<td>0.974</td>
+<td>0.86</td>
+<td>0.80</td>
+<td><strong>0.83 [SPOKEN]</strong></td>
+<td>0.90</td>
+</tr>
+</tbody>
+</table>
+<p>Note on the problem-list sensitivity: the abstract leads with 0.40 (chart review); the discussion says the problem list caught "only about half", which is the 0.52 against the discharge code. Both are in the paper. The script used 0.40. Spoken derivations: 0.83 / 0.40 = 2.1 ("about twice as many"); algorithm 2 PPV 0.64 means 36% of flags wrong ("more than a third").</p>
+<p><strong>Care-gap analysis (p. 6, Figure 2 p. 12), validation set, HF by discharge diagnosis.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Care gap</th>
+<th>Denominator</th>
+<th>Alg 1</th>
+<th>Alg 2</th>
+<th>Alg 3</th>
+<th>Alg 4</th>
+<th>Alg 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No prior echocardiogram</td>
+<td>195 of 1,631 (12.0%)</td>
+<td>66 (33.8%)</td>
+<td>≈137</td>
+<td>100 (66 + 34)</td>
+<td>≈135</td>
+<td>≈141</td>
+</tr>
+<tr>
+<td>EF ≤40%, no ACE inhibitor/ARB at discharge</td>
+<td>109 of 430 (25.3%)</td>
+<td>76 (69.7%)</td>
+<td>100 (91.7%)</td>
+<td>97 (88.9%)</td>
+<td>106 (97.2%)</td>
+<td>105 (96.3%)</td>
+</tr>
+<tr>
+<td>EF ≤40%, no evidence-based beta-blocker</td>
+<td>91 of 430 (21.2%)</td>
+<td>44 (48.3%)</td>
+<td>76 (83.5%)</td>
+<td>69 (75.8%)</td>
+<td>82</td>
+<td>82</td>
+</tr>
+<tr>
+<td>False positives, no-echo metric (figure legend)</td>
+<td>–</td>
+<td>6</td>
+<td>318</td>
+<td>41</td>
+<td>56</td>
+<td>71</td>
+</tr>
+<tr>
+<td>PPV, no-echo metric</td>
+<td>–</td>
+<td>0.92</td>
+<td>0.30</td>
+<td>0.71</td>
+<td>0.71</td>
+<td>0.67</td>
+</tr>
+</tbody>
+</table>
+<p>Values marked ≈ are read off the bar chart; the text gives only "between 69 and 74" more than algorithm 1 for algorithms 2, 4 and 5. Spoken derivations: 135–141 vs 66 ("about twice as many"); 82 vs 44 = 1.86 ("nearly twice"); 318 false vs ≈137 true ("more than twice as many false flags as true ones"); PPV 0.67–0.71 ("wrong about three times in ten").</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Authors' stated limitations (p. 7)</td>
+<td>Both gold standards imperfect (discharge codes misclassify, including upcoding; chart review had imperfect reliability and possible sampling bias); single institution; possible missed contraindications; not validated in outpatients</td>
+</tr>
+<tr>
+<td>Appraisal points that are mine, not the authors'</td>
+<td>Incorporation: group 1 of the chart-review standard is defined by discharge code + loop diuretic + echocardiogram, which overlap with algorithm 2's triggers and with model predictors, so agreement is partly built in (answer to question 4: flattering). The assumed-negative stratum is the one to audit, because unreviewed missed cases hit sensitivity (answer to question 5). Excluding in-hospital deaths and hospice discharges conditions on information unavailable at the second midnight</td>
+</tr>
+<tr>
+<td>Funding, conflicts</td>
+<td>AHRQ grant K08HS23683; funder had no role. Drs Sontag and Blecker: patent pending for a machine-learning algorithm to predict diabetes</td>
+</tr>
+<tr>
+<td>Ethics</td>
+<td>NYU School of Medicine IRB, waiver of consent</td>
+</tr>
+</tbody>
+</table>
+<p>Answers to questions 1–3 and 6: (1) a head-to-head comparison of simple and complex approaches; (2) sensitivity, 71.4%, with specificity 98.7%; (3) sensitivity, 0.68 to 0.83 at PPV 0.90; (6) 0.40 and 0.83, no confidence intervals, reference standard partly built from discharge code, diuretic and echocardiogram.</p>
+<h3>Paper 2 — Bellanca 2023 (PULSE)</h3>
+<p><strong>Authors' stated rationale (pp. 1–2).</strong> Data on heart failure subtype "in broad populations are lacking"; "it is unknown whether current HF incidence and prevalence rates are consistent with historical data". Most UK linked-data studies "looked at overall HF only"; subtype studies used "small samples and single institutions"; generalisability of non-UK subtype data to England is unclear. Their fix: estimate incidence, prevalence and patient characteristics overall and by subtype in CPRD Aurum linked to HES and ONS.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Descriptive non-interventional cohort; no formal statistical comparisons</td>
+</tr>
+<tr>
+<td>Data source and linkage</td>
+<td>CPRD Aurum (September 2020 extract), linked to HES Admitted Patient Care and ONS mortality; HES/ONS data to March 2020, linked to 81% of CPRD data</td>
+</tr>
+<tr>
+<td>Era</td>
+<td>1 January 2015 to 31 December 2019</td>
+</tr>
+<tr>
+<td>Denominator</td>
+<td>11,414,490 adults ≥18 <strong>[SPOKEN as "about eleven point four million"]</strong>, acceptable-quality records, eligible for HES linkage, ≥1 day in study period. Index = registration + 1 year, no earlier than 1 Jan 2015</td>
+</tr>
+<tr>
+<td>Flow (Fig. 1, p. 3)</td>
+<td>37,238,363 in extract → 30,309,483 eligible for linkage → 14,570,417 contributing → 11,414,664 adults → 11,414,490 after 174 missing sex</td>
+</tr>
+<tr>
+<td>HF case definition</td>
+<td>Any HF diagnosis code in CPRD Aurum or HES (code lists in Additional file 1, Tables S1–S3, not seen). 257,848 with a code in CPRD; 300,070 in HES; 398,239 in either; 14,343 excluded (diagnosis after follow-up ended)</td>
+</tr>
+<tr>
+<td>Derived by me from Fig. 1</td>
+<td>In both sources 159,679; HES only 140,391 (35.3% of 398,239, spoken as "roughly a third"); CPRD only 98,169</td>
+</tr>
+<tr>
+<td>Final HF cohort</td>
+<td>383,896 <strong>[SPOKEN as "about three hundred and eighty-four thousand"]</strong>; 207,935 (54%) prevalent at entry; 175,961 (46%) incident</td>
+</tr>
+<tr>
+<td>Incident definition</td>
+<td>First HF code within study period, with ≥12 months of data before index</td>
+</tr>
+<tr>
+<td>Prevalence definition</td>
+<td>Any HF code in the record before each 30 June cross-section</td>
+</tr>
+<tr>
+<td>Subtype definition</td>
+<td>From primary care record only: diagnostic code indicating EF ≤40 (reduced) or &gt;40 (preserved), or an EF measure in the year before index, provided the latest code was not inconsistent. Otherwise "unknown"</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Subtype codes not formally validated; reviewed by two colleagues. No validation of the overall HF case definition reported. Code list described as broader than Conrad 2018</td>
+</tr>
+<tr>
+<td>Incidence, overall (Table 1)</td>
+<td>175,790 incident cases; 11,210,522 patients; 39,330,587.1 person-years; 4.47 per 1,000 PY (95% CI 4.45–4.49)</td>
+</tr>
+<tr>
+<td><strong>Incidence 2015, crude [SPOKEN]</strong></td>
+<td><strong>4.10 per 1,000 PY (95% CI 4.06–4.15)</strong></td>
+</tr>
+<tr>
+<td><strong>Incidence 2019, crude [SPOKEN]</strong></td>
+<td><strong>4.85 per 1,000 PY (95% CI 4.80–4.90)</strong></td>
+</tr>
+<tr>
+<td>Incidence by year (Fig. 3)</td>
+<td>4.10, 4.24, 4.54, 4.60, 4.85</td>
+</tr>
+<tr>
+<td>Incidence age &gt;85</td>
+<td>Women 45.0 (44.4–45.5); men 55.2 (54.4–56.0) per 1,000 PY</td>
+</tr>
+<tr>
+<td>Prevalence (Fig. 5)</td>
+<td>2.07%, 2.15%, 2.23%, 2.31%, 2.41% for 2015–2019 (text: 2.1% to 2.4%); intervals not given in main text</td>
+</tr>
+<tr>
+<td>Authors' rescaling</td>
+<td>Assuming 78% of the UK population is adult and zero prevalence under 18: about 1.6% in 2015 and 1.9% in 2019 of the whole population; 1.25 million UK adults in 2019 assuming 52 million adults</td>
+</tr>
+<tr>
+<td>Comparator (Conrad 2018, as cited)</td>
+<td>2014 incidence 332 per 100,000 PY; prevalence 1.6% of UK population</td>
+</tr>
+<tr>
+<td><strong>No subtype [SPOKEN]</strong></td>
+<td><strong>283,672 of 383,896 (73.9%)</strong></td>
+</tr>
+<tr>
+<td>With subtype</td>
+<td>100,224 (26.1%): HFrEF 68,780; HFpEF 31,444 (68,780 / 31,444 = 2.19, spoken as "better than two to one")</td>
+</tr>
+<tr>
+<td>Subtype among incident cases (Table 1)</td>
+<td>HFrEF 10.9%, HFpEF 7.9%, unknown 81.2%</td>
+</tr>
+<tr>
+<td>Sensitivity analysis</td>
+<td>Subtype from a valid EF measure at index only: HFpEF 61.5%, HFrEF 38.5%; n not reported</td>
+</tr>
+<tr>
+<td>Unknown vs known subtype (Table 2)</td>
+<td>Mean age 76.1 vs 72.2 (HFrEF) and 71.7 (HFpEF); HF hospitalisation in prior 12 months 10.6% vs 5.9% and 2.6%; anaemia 14.9% vs 8.5% and 8.9%; COPD 24.5% vs 19.9% and 16.9%. Text: fewer on standard-of-care treatment</td>
+</tr>
+<tr>
+<td>Table 2, total cohort</td>
+<td>Mean age 75.0 (SD 14.2); 53.3% male; hypertension 78.7%; IHD 57.7%; AF 43.1%; T2D 26.5%; CKD 35.2%</td>
+</tr>
+<tr>
+<td>Authors' explanation of the rise (p. 8)</td>
+<td>Most likely a true increase; may partly reflect improved coding practice and/or improved diagnosis</td>
+</tr>
+<tr>
+<td>Authors' limitations (pp. 8–9)</td>
+<td>Reliance on codes; subtype codes unvalidated; missing subtype may differ by severity (selection bias); primary care prescriptions only; no cardiomyopathy estimates because of concerns over cardiomyopathy coding accuracy in primary care; the known-subtype ratio may not generalise to the unknowns</td>
+</tr>
+<tr>
+<td>Funding, conflicts</td>
+<td>Boehringer Ingelheim funded design, collection, analysis, interpretation and medical writing. All three authors are full-time Boehringer Ingelheim employees</td>
+</tr>
+<tr>
+<td>Approval</td>
+<td>ISAC protocol 20_000051</td>
+</tr>
+</tbody>
+</table>
+<p>Answers to questions 7–11: (7) diagnosis from CPRD or HES, subtype from primary care only; (8) improved coding and/or improved diagnosis; (9) it reversed, to HFpEF 61.5%; (10) older patients with recent HF admissions who are less investigated and less treated; (11) 4.10 (4.06–4.15) to 4.85 (4.80–4.90) per 1,000 person-years, with an unvalidated code-based case definition.</p>
+<h2>Not reported</h2>
+<p><strong>Blecker 2016</strong></p>
+<ul>
+<li>Confidence intervals for any sensitivity, PPV or AUC — <strong>spoken</strong></li>
+<li>Number of unique patients behind the 47,119 hospitalisations, or any handling of repeat admissions across the split — <strong>spoken</strong></li>
+<li>Any statistical test of differences in AUC between algorithms — <strong>spoken</strong></li>
+<li>Specificity and negative predictive value of the five algorithms; calibration — <strong>spoken</strong></li>
+<li>External validation — <strong>spoken</strong></li>
+<li>AUC against the chart-review standard</li>
+<li>Sizes of the three chart-review strata, and the weights used</li>
+<li>Total number of charts reviewed in validation</li>
+<li>Missing-data handling beyond presence/absence indicators</li>
+<li>Registration or pre-specified protocol; a designated primary outcome</li>
+</ul>
+<p><strong>Bellanca 2023</strong></p>
+<ul>
+<li>Validation of the HF case definition — <strong>spoken</strong></li>
+<li>Which HES diagnostic positions counted — <strong>spoken</strong></li>
+<li>The standard population used for age and sex standardisation — <strong>spoken</strong></li>
+<li>Number of patients in the EF-measure-only sensitivity analysis — <strong>spoken</strong></li>
+<li>Secondary care prescribing — <strong>spoken</strong></li>
+<li>Code lists (in supplementary tables, not in the PDF) — <strong>spoken as not seen</strong></li>
+<li>Any rescaled incidence comparison with the 2014 estimate — <strong>spoken</strong></li>
+<li>Confidence intervals for prevalence in the main text</li>
+<li>Whether ONS death certificates were used for case finding</li>
+<li>How mid-range ejection fraction was handled other than by the single ≤40 / &gt;40 cut</li>
+<li>Data or a citation behind the concern about cardiomyopathy coding accuracy — <strong>spoken</strong></li>
+</ul>
+<h2>Flagged as uncertain</h2>
+<p><strong>Blecker 2016</strong></p>
+<ol>
+<li><strong>PPV of algorithm 4 against chart review (pp. 1, 14).</strong> The abstract says algorithms 3, 4 and 5 had sensitivities of 0.68, 0.77 and 0.83 "with PPV of 0.9"; Table 2 gives 0.88 for algorithm 4. <em>Hedged in script</em> (followed the table and said the two disagree).</li>
+<li><strong>Definition and weighting of the assumed strata (pp. 4–5).</strong> Group 2 is "the absence of these three characteristics": none of the three, or not all three? I read it as none. It is also unclear whether groups 1 and 2 entered the weighting as certain or at their earlier PPV 94% / NPV 99%. <em>Hedged in script.</em></li>
+<li><strong>Beta-blocker percentage (p. 6).</strong> "82 (90.9%)" of 91 hospitalisations; 82 / 91 is 90.1%. <em>Omitted from script.</em></li>
+<li><strong>Table 1 dispersion label (p. 13).</strong> Age is given as "Mean (SE) 60.9 (18.15)"; that value is only plausible as a standard deviation. <em>Omitted from script.</em></li>
+</ol>
+<p><strong>Bellanca 2023</strong></p>
+<ol start="5">
+<li><strong>HFrEF/HFpEF split (pp. 1, 4, 6, 9).</strong> The paper reports 70.1% / 29.9% throughout, but its own counts (68,780 and 31,444 of 100,224) give 68.6% / 31.4%. <em>Hedged in script; percentage deliberately not spoken.</em></li>
+<li><strong>Flow diagram arithmetic (p. 3).</strong> 37,238,363 minus the printed 9,928,880 "not linkable (18.6%)" is 27,309,483, not 30,309,483; 18.6% corresponds to about 6.93 million, so the exclusion count looks like a typo. Separately, 30,309,483 − 15,738,542 = 14,570,941, against 14,570,417 printed. The final denominator is internally consistent from that point on. <em>Omitted from script.</em></li>
+<li><strong>Incidence denominator (p. 4).</strong> 11,414,490 − 207,935 prevalent = 11,206,555, but 11,210,522 patients are reported in the incidence calculation. Not explained. <em>Omitted from script.</em></li>
+<li><strong>Crude versus standardised (pp. 3, 4, 6).</strong> Methods say incidence and prevalence were age- and sex-standardised; results call the incidence rates "crude"; the discussion calls prevalence "age- and sex-stratified"; Fig. 5's axis says standardised. No standard population named. <em>Hedged in script; incidence spoken as crude, as the results text labels it.</em></li>
+<li><strong>Characteristics in text versus Table 2 (pp. 4–7).</strong> For example the discussion gives IHD 74.6% vs 51.5% and AF 50.9% vs 34.6% (HFrEF vs HFpEF), while Table 2 gives 67.8% vs 44.4% and 44.2% vs 26.5%. Probably different sub-cohorts (prevalent cases, or the 2019 cross-section in the supplement), but not labelled. <em>Omitted from script.</em></li>
+<li><strong>Approval date (pp. 3, 9).</strong> 21 September 2020 in the methods, 21 September 2021 in the declarations. <em>Omitted from script.</em></li>
+</ol>
+<h2>Key quotations</h2>
+<p><strong>Blecker 2016</strong></p>
+<ul>
+<li>"Head-to-head comparisons of the accuracy of different approaches to cohort identification are lacking" — <a href="https://doi.org/10.1001/jamacardio.2016.3236">Blecker 2016</a>, p. 2</li>
+<li>"we prioritized high positive predictive value to minimize false positives" — <a href="https://doi.org/10.1001/jamacardio.2016.3236">Blecker 2016</a>, p. 2</li>
+<li>"there were limitations in both validation gold standards" — <a href="https://doi.org/10.1001/jamacardio.2016.3236">Blecker 2016</a>, p. 7</li>
+</ul>
+<p><strong>Bellanca 2023</strong></p>
+<ul>
+<li>"we were unable to formally validate the codes for HFrEF and HFpEF" — <a href="https://doi.org/10.1186/s12872-023-03337-1">Bellanca 2023</a>, p. 8</li>
+<li>"due to concerns over the accuracy of cardiomyopathy coding in primary care, no cardiomyopathy estimates were made" — <a href="https://doi.org/10.1186/s12872-023-03337-1">Bellanca 2023</a>, p. 9</li>
+<li>"it may also partially reflect improved coding practices in primary and secondary care" — <a href="https://doi.org/10.1186/s12872-023-03337-1">Bellanca 2023</a>, p. 8</li>
+</ul>
+<h2>Worth reading next</h2>
+<p>Both are taken from the PULSE reference list; details are as cited there and have not been checked against the originals.</p>
+<blockquote>
+<p>Koudstaal S, Pujades-Rodriguez M, Denaxas S, ... et al. Prognostic burden of heart failure recorded in primary care, acute hospital admissions, or both: a population-based linked electronic health record cohort study in 2.1 million people. <em>Eur J Heart Fail.</em> 2017;19(9):1119–27.</p>
+</blockquote>
+<p>The direct follow-up to the "roughly a third were hospital-only" point: what recording source means for who the patients are.</p>
+<blockquote>
+<p>Conrad N, Judge A, Tran J, ... et al. Temporal trends and patterns in heart failure incidence: a population-based study of 4 million individuals. <em>Lancet.</em> 2018;391(10120):572–80.</p>
+</blockquote>
+<p>The 2014 comparator PULSE measures itself against, with the narrower code list.</p>
+<h2>Pipeline notes and calls made</h2>
+<ul>
+<li><strong>Primary estimate for Blecker 2016.</strong> The paper names no primary outcome and reports no confidence intervals. I treated the sensitivity contrast against chart review (problem list 0.40, combined model 0.83) as the primary result, and the script says aloud that no interval exists.</li>
+<li><strong>Figure budget.</strong> Three result figures spoken per paper (0.40, 0.68, 0.83; 4.10 and 4.85 with intervals, 73.9%). Two orientation figures in the PULSE design segment and one in Blecker. Other magnitudes are plain-language arithmetic on the tables above, each shown beside its source figure.</li>
+<li><strong>Supplementary files were not available</strong> for either paper, so the PULSE code lists (Tables S1–S3) and Blecker's eTables were not read.</li>
+<li><strong>Links.</strong> No Paperpile links were available; DOIs from the PDFs are used, and quotes cite PDF page numbers as plain text.</li>
+<li><strong>Gap markers.</strong> The script contains 11 paragraphs consisting only of an ellipsis character; the pipeline renders each as 4 seconds of silence.</li>
+<li><strong>Script location.</strong> The spoken text is in <code>episode-script.md</code> alongside this file and is not duplicated here.</li>
+</ul><details><summary>Spoken script</summary><p>A pair of papers on one problem: finding people with heart failure in routine health records. The first, from JAMA Cardiology, is a single-centre retrospective validation study comparing a ladder of increasingly complex ways to flag heart failure inpatients in real time. The problem list missed most of them, and models that read free-text notes found about twice as many. The second, from B-M-C Cardiovascular Disorders, is a descriptive cohort in linked English primary and secondary care data. Heart failure incidence drifted upwards, and nearly three quarters of patients had no recorded subtype. Neither changes what you do in clinic. Both should change how much you trust a heart failure code list.</p>
+<p>Start with the JAMA Cardiology paper, from Saul Blecker and colleagues in New York. The decision belongs to a hospital aiming heart failure quality improvement at inpatients while they are still in the building. Which signal in the record finds them? The authors say problem lists are incomplete, and earlier real-time studies used a handful of clinical factors with mixed success. Nobody had compared simple and complex approaches head to head. So a health system could not tell whether machine learning earns its implementation cost. This paper builds that ladder and climbs it rung by rung.</p>
+<p>The design is a retrospective validation study at a single academic centre, N-Y-U Langone, using its Epic electronic health record. They took adult hospitalisations admitted from January twenty thirteen and discharged by the end of February twenty fifteen. That gave about forty-seven thousand hospitalisations. Note the unit. These are hospitalisations, not patients. The paper doesn't report how many individual people that represents, so repeat admissions from one person may sit on both sides of the development and validation split.</p>
+<p>The exclusions matter. Stays of less than a day were out, as was obstetrics. So were patients who died in hospital or were discharged to hospice, on the grounds that quality metrics exclude them. That is a selection made on information the algorithm would not have at the moment it runs.</p>
+<p>Each algorithm had to make its call using only what was in the record by the second midnight of the stay. The simplest was heart failure on the problem list, and nothing else. The next was an either-or rule: heart failure on the problem list, or an inpatient loop diuretic, or a raised brain natriuretic peptide. The third was a logistic regression on structured data, meaning demographics, laboratory results, vital signs, medications and prior diagnoses. The fourth was a regularised logistic regression across the words in clinical notes and imaging reports. The fifth combined the structured data and the free text. Ejection fraction was not among the structured variables, because their database did not hold it as a structured field.</p>
+<p>Before the reference standard, a quick one. What did the authors say earlier work had failed to provide?</p>
+<p>…</p>
+<p>A head-to-head comparison. Earlier studies tested one approach at a time, so nobody could say whether the complex methods were worth their extra cost.</p>
+<p>Now the reference standard, which is where this paper gets interesting. There are two. The first is the discharge diagnosis, an I-C-D nine heart failure code in any position. The models were trained on that label. The authors checked it against physician review in an initial sample of charts. Specificity was very high, but the code missed more than a quarter of the heart failure the physicians found. So the models were trained towards a target that is itself insensitive.</p>
+<p>The second reference standard is physician chart review in the validation set, using criteria from the Atherosclerosis Risk in Communities study. But they did not review a simple random sample. Hospitalisations with a discharge code, a loop diuretic and an echocardiogram together were treated as near-certain heart failure, on the strength of an earlier chart review. Hospitalisations with none of those, as I read the wording, were treated as near-certain negatives. Only the uncertain middle was sampled for review, and the results were weighted back together.</p>
+<p>Try this before I go on. The models were trained on the discharge code. Against physician review, was that code's weakness sensitivity or specificity?</p>
+<p>…</p>
+<p>Sensitivity. Specificity was very high, but the code missed more than a quarter of physician-confirmed heart failure. The models learned from a label that under-calls the disease.</p>
+<p>On to what they found. The answer to the authors' question is that complexity did buy something, and what it bought was sensitivity. Against chart review, the problem list was almost never wrong when it said heart failure. But its sensitivity was zero point four zero. It missed the majority.</p>
+<p>The paper doesn't report a confidence interval for that figure. It doesn't report one for any sensitivity, predictive value or area under the curve. So every number in this segment arrives without its uncertainty, and I can't supply one.</p>
+<p>The either-or rule went the other way. Sensitivity rose to roughly three quarters, but more than a third of its flags were wrong.</p>
+<p>The three models are the real comparison. Against the discharge code, all three discriminated very well, with areas under the curve that were high and close together. The paper doesn't report a formal test of the differences between them.</p>
+<p>The separation shows up against chart review. At about the same positive predictive value, the structured-data regression had a sensitivity of zero point six eight. The combined structured and free-text model had a sensitivity of zero point eight three. The free-text-only model sat in between, at a slightly lower predictive value. The abstract and the results table disagree a little on that last predictive value, and I have followed the table.</p>
+<p>Which was it? Did adding free text mainly improve positive predictive value, or sensitivity?</p>
+<p>…</p>
+<p>Sensitivity. Predictive value was held roughly level, because the authors set the model thresholds to protect it. What free text added was cases found.</p>
+<p>The authors then asked a practical question. Take coded heart failure admissions with a care gap: no echocardiogram, or a low ejection fraction and no guideline drug at discharge. How many would each algorithm have flagged early? The free-text models flagged about twice as many of the patients without an echocardiogram as the problem list did. They flagged nearly twice as many of those discharged without a heart failure beta-blocker. For angiotensin converting enzyme inhibitors and receptor blockers, the gain was smaller.</p>
+<p>There is a catch, and it is printed in a figure legend, not in the abstract. Those counts are true positives only. Among patients with no echocardiogram, the either-or rule produced more than twice as many false flags as true ones. Even the best models were wrong about three times in ten.</p>
+<p>What to watch for. The first thing is circularity. The chart-review standard treated anyone with a discharge code, a loop diuretic and an echocardiogram as heart failure. But a loop diuretic is one of the triggers in the either-or rule. Medications, prior diagnoses and echocardiogram reports all feed the models. So part of the reference standard is built from the same ingredients as the tests. And the stratum treated as negative does not appear to have been reviewed afresh in this validation. Its status rests on an earlier sample.</p>
+<p>So which way does that push the reported accuracy, flattering or harsh?</p>
+<p>…</p>
+<p>Flattering, if anything. When a reference standard shares components with the test it is judging, some agreement is built in. That is my reading, not the authors'. They acknowledge possible sampling bias in the chart review and do not quantify it.</p>
+<p>The second thing is the single centre. One hospital, one vendor's record, one documentation culture, and I-C-D nine coding. A model that has learned which words New York physicians type will not carry those weights elsewhere. The authors say as much. They expect the approach to be replicated with local validation, not the model transported. There was no external validation.</p>
+<p>The third is the review itself. Two physicians overlapped on a subset of charts and agreed well, but not perfectly. The sampled validation charts were then read by one physician. The paper also doesn't report specificity or negative predictive value for any of the algorithms, and it doesn't report calibration.</p>
+<p>For your own work, the transferable lesson is about the label. This team validated their code-based definition against charts, found it missed more than a quarter of cases, and trained on it anyway. Any phenotype you build in hospital data against a coded reference inherits the same ceiling. Their stratified review, reading only the uncertain middle, is efficient. It only works if the strata assumed to be certain really are.</p>
+<p>Here is one to think through. If you copied their sampling scheme for a cardiomyopathy code list, which stratum would you most want to audit?</p>
+<p>…</p>
+<p>The assumed negatives. The paper is not clear on whether that stratum was counted as entirely negative or weighted by its earlier predictive value. Either way, sensitivity is the measure most exposed. Missed cases in an unreviewed stratum are exactly what it cannot see.</p>
+<p>Before the second paper. What was the sensitivity of the problem list against chart review, what did the best model reach, and what feature of the reference standard would stop you quoting either with confidence?</p>
+<p>…</p>
+<p>The problem list had a sensitivity of zero point four zero. The combined structured and free-text model reached zero point eight three, at a similar positive predictive value. No confidence interval is reported for either. And the chart-review standard was partly constructed from the discharge code, diuretic use and echocardiography, which overlap with what the algorithms see. Does it change practice? For a hospital, it supports not relying on the problem list. Beyond that it is a single-centre demonstration, interesting but not portable.</p>
+<p>The second paper takes the same problem to national scale, with a different purpose. Blecker's group asked how well a record can find heart failure in one hospital. The next group takes the codes largely on trust and counts with them.</p>
+<p>This is the PULSE study, by Bellanca, Linden and Farmer, in B-M-C Cardiovascular Disorders. The decision here sits with anyone planning services or sizing a population. How many people in England have heart failure, and how many of each ejection fraction subtype? The authors say the big linked-data studies ignored subtype, and subtype studies came from small single-institution samples or from other countries. They also say it was unknown whether current rates matched the historical ones. Their move is to run the question through the larger English primary care database, linked to hospital data.</p>
+<p>The design is a descriptive cohort. There are no hypothesis tests and no causal claims, and the authors say so. The primary care data come from the Clinical Practice Research Datalink, specifically the Aurum database. That was linked to the Hospital Episode Statistics admitted patient care dataset and to Office for National Statistics mortality data. From here I'll call them C-P-R-D and H-E-S. The study window ran from the start of twenty fifteen to the end of twenty nineteen. The denominator was about eleven point four million adults with linkable records of acceptable quality.</p>
+<p>A heart failure case was anyone with a heart failure diagnosis code in either C-P-R-D or H-E-S. That gave about three hundred and eighty-four thousand people. A case was incident if the first code fell inside the study window, with at least a year of prior registration to screen out existing disease. Prevalence was read off at the midpoint of each year.</p>
+<p>The code lists are in supplementary tables, which I have not seen. I'm working from the main paper. The authors say their list is broader than the one used in the best-known earlier C-P-R-D study. The main text doesn't say which diagnostic positions counted in H-E-S. And it reports no validation of the heart failure case definition itself.</p>
+<p>Subtype came only from primary care. A patient counted as reduced ejection fraction if a diagnostic code said so, or if a recorded ejection fraction in the year before index fell at or below the conventional threshold. Everything above that single line was called preserved, mildly reduced included. The subtype codes were not formally validated. Two colleagues with knowledge of heart failure in primary care reviewed them. Everyone without a code or a measurement was labelled unknown.</p>
+<p>Quick check on the design. Where did the heart failure diagnosis come from, and where did the subtype come from? The same sources, or different?</p>
+<p>…</p>
+<p>Different. The diagnosis could come from primary care or from hospital records. The subtype could only come from primary care. So a patient coded only in hospital had no route to a subtype unless the general practice record happened to carry an ejection fraction.</p>
+<p>The findings. On the authors' first question, whether current rates match the historical ones, incidence rose modestly and steadily across the study. The crude rate in twenty fifteen was four point one zero per thousand person-years, with a ninety-five percent confidence interval from four point zero six to four point one five. By twenty nineteen it was four point eight five, with an interval from four point eight zero to four point nine zero. Those intervals are tight because the denominator is enormous. They describe sampling error. They say nothing about whether the codes are right.</p>
+<p>Prevalence moved the same way, a small rise year on year.</p>
+<p>One thing to listen for. The methods describe age and sex standardisation, and the results call the incidence figures crude. The paper doesn't name a standard population. So I can't tell you how much of the rise reflects an ageing denominator.</p>
+<p>The authors compare themselves with the earlier C-P-R-D study, which reported lower figures for twenty fourteen. They offer two explanations. Their denominator is adults only, and their code list is broader. Rescaled to the whole population, they say their prevalence lines up with the earlier estimate. For incidence they say the adjustment is less straightforward, and they don't attempt it.</p>
+<p>Stop and try this. Incidence went up. The authors call a true increase the most likely reason. What other explanation do they themselves put on the table?</p>
+<p>…</p>
+<p>Better coding and better diagnosis. They say the rise most likely reflects a true increase, but may partly reflect improved coding practice in primary and secondary care. A descriptive study has no way to apportion the two.</p>
+<p>Now the subtype question, which is the finding I would carry away. Seventy-three point nine percent of the heart failure cohort had no identifiable subtype. Among incident cases it was worse still.</p>
+<p>Among those who did have a subtype, reduced ejection fraction outnumbered preserved by better than two to one. And here the paper trips over itself. The headline split in the abstract does not match the split you get by dividing the paper's own counts. The gap is small, a point or two, but it is flagged in the notes, and it is why I'm not giving you the percentage.</p>
+<p>More important is the sensitivity analysis. Restrict to people whose subtype came from a valid recorded ejection fraction at index, and the ratio flips. Preserved ejection fraction becomes the majority. The authors suggest measurements are more often entered for preserved patients. The paper doesn't report how many patients that analysis contained.</p>
+<p>Which way did the subtype ratio go when they relied on measured ejection fraction alone?</p>
+<p>…</p>
+<p>It reversed. On codes plus measurements, reduced ejection fraction dominated. On measurements alone, preserved did. The direction of the answer depends on how the subtype got recorded, which tells you the recording is doing much of the work.</p>
+<p>And the unknowns are not a random sample. They were older. More of them had a heart failure hospitalisation in the prior year. Fewer were on standard treatment. The authors read that as heart failure being recorded as a comorbidity during some other admission, without full investigation or follow-up.</p>
+<p>What to watch for. The case definition carries everything, and it is not validated in this paper. Work through the flow diagram and, on my arithmetic, roughly a third of coded cases appeared in hospital data alone. The first paper is the cautionary tale here. A hospital heart failure code in any position was specific but insensitive against chart review, in one American centre under I-C-D nine. Whether English hospital coding behaves the same way is not something either paper tells you.</p>
+<p>Next, the missing subtype data. Close to three quarters are missing, and visibly not missing at random. The authors concede that applying the known-subtype ratio to the unknowns may not be valid. I would not quote that ratio as an estimate of anything except recording behaviour. What the study does establish is a recording gap.</p>
+<p>Then, who wrote it. All three authors are employees of Boehringer Ingelheim, which funded the study and the medical writing. That does not alter a count. But a funder's interest in the size of a treatable population is worth keeping in mind, and the paper does close by scaling prevalence up to a national headcount.</p>
+<p>The paper also doesn't report prescribing from secondary care, because C-P-R-D holds primary care prescriptions only. The authors warn that their figures for drugs started in hospital are underestimates.</p>
+<p>For your work, the line that should catch your ear is in the limitations. They considered splitting cases into ischaemic and non-ischaemic cardiomyopathy, and declined, citing concerns over the accuracy of cardiomyopathy coding in primary care. They give no data and no reference for that concern. That is precisely the gap a dilated cardiomyopathy phenotype validation would fill. And the subtype result is a warning for any phenotype that needs an imaging-derived number. If ejection fraction is this poorly captured in Aurum, a definition that requires it will select an unusual subset.</p>
+<p>A question to carry. Suppose you defined a C-P-R-D cohort by requiring a recorded ejection fraction. What kind of patient does this paper predict you would lose?</p>
+<p>…</p>
+<p>The older ones, with recent heart failure admissions, less investigated and less treated. In this study the unknown-subtype group was older, had more heart failure hospitalisations in the prior year, and was less often on standard therapy. A cohort that requires the measurement is a cohort of the better worked-up.</p>
+<p>To close this paper. What happened to incidence between twenty fifteen and twenty nineteen, and what single fact about the case definition limits how you read it?</p>
+<p>…</p>
+<p>Crude incidence rose from four point one zero per thousand person-years, with an interval from four point zero six to four point one five, to four point eight five, with an interval from four point eight zero to four point nine zero. The limit is that the code-based case definition was not validated here, and the authors accept that better coding may explain part of the rise. Practice-changing? No. It is a useful denominator paper, and an honest demonstration that subtype recording in primary care is poor.</p>
+<p>Where they land. Blecker and colleagues show that inside one hospital the problem list finds a minority of heart failure and free text finds much more, against a reference standard with some circularity in it. The PULSE study gives a large English count with tight intervals and an unvalidated case definition, and shows that subtype recording is too sparse to support a subtype ratio. Together they establish that the method of ascertainment moves the answer. They don't establish what the true answer is. The first is the stronger evidence on accuracy, because it is the only one that looked at charts. The next action is to pull the PULSE supplementary code lists and set them beside the lists you already use.</p></details></body></html>
