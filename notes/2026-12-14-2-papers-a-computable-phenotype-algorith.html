@@ -1,0 +1,455 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>A myocarditis phenotype changes hospital; ibuprofen vs naproxen</title><style>
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e5e5ea;background:#1c1c1e}a{color:#6cb4ff}th,td{border-color:#48484a}}
+table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #c7c7cc;padding:.3rem .55rem;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #8e8e93;margin-left:0;padding-left:1rem}details{margin-top:2rem}
+</style></head><body><h1>Episode: two routine-data methods papers (a myocarditis/pericarditis phenotype validation and an NSAID target trial emulation) — Monday 14 December 2026</h1>
+<p><strong>Estimated duration:</strong> about 18 minutes (≈2,700 words ÷ 150) · <strong>Mode:</strong> standard · <strong>Uncertain flags:</strong> 14</p>
+<p>These notes are for before or after the listen, not during. Reading along while listening costs retention.</p>
+<p>The script (<code>episode-script.md</code>) contains ten retrieval gap markers: paragraphs holding only an ellipsis character, which the pipeline turns into silence.</p>
+<h2>Try these first</h2>
+<p>Attempt all of these cold, before the first listen. Getting them wrong is the point. Answers are in the extracted-facts tables further down.</p>
+<p><strong>Paper 1 — Deady et al., phenotype validation</strong></p>
+<ol>
+<li>Only the charts the algorithm flagged were reviewed. Which accuracy measure is missing?</li>
+<li>Was the positive predictive value at the new site closer to 60% or to 80%, and which site did better?</li>
+<li>For the false positives, was the main cause thin documentation or a competing diagnosis?</li>
+<li>When insufficient-evidence cases are counted as false positives at both sites, does the gap between the sites widen or narrow?</li>
+<li>(Close) What was the positive predictive value at the new site, and what feature of the comparison stops you blaming the drop on the change of hospital?</li>
+</ol>
+<p><strong>Paper 2 — Bech-Drewes et al., ibuprofen versus naproxen</strong></p>
+<ol start="6">
+<li>According to the authors, what went wrong in the one randomised head-to-head trial?</li>
+<li>Which exclusion matters most when you come to read the bleeding result?</li>
+<li>Before adjustment, was there any difference in vascular events between the two drugs?</li>
+<li>Which component carried the composite: ischaemic stroke or vascular death?</li>
+<li>(Close) What was the adjusted hazard ratio for major vascular events, and what feature of the crude data should make you cautious about it?</li>
+</ol>
+<h2>Re-listen schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Re-listen</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 (+1 day)</td>
+<td>Tuesday 15 December 2026</td>
+</tr>
+<tr>
+<td>2 (+1 week)</td>
+<td>Monday 21 December 2026</td>
+</tr>
+<tr>
+<td>3 (+3–4 weeks)</td>
+<td>Monday 4 January to Monday 11 January 2027</td>
+</tr>
+<tr>
+<td>4 (+2–3 months, year-long retention only)</td>
+<td>around Monday 1 March 2027 (window 14 February to 14 March 2027)</td>
+</tr>
+</tbody>
+</table>
+<p>Each re-listen must be preceded by an attempt at the questions above from memory. Passive re-listening without a retrieval attempt is low-yield rereading.</p>
+<h2>Papers</h2>
+<hr />
+<blockquote>
+<p>Deady M, Duncan R, Sonesen M, ... 7 more ..., Anderson SA, Ezzeldin H. A computable phenotype algorithm for postvaccination myocarditis/pericarditis detection using real-world data: Validation study. <em>J Med Internet Res.</em> 2024;26:e54597. Journal article. <a href="https://doi.org/10.2196/54597">doi:10.2196/54597</a></p>
+<p>Bech-Drewes A, Pedersen L, Bonnesen K, ... 2 more ..., Lash TL, Schmidt M. Short-term cardiovascular risks associated with ibuprofen versus naproxen initiation: a target trial emulation. <em>Eur Heart J Cardiovasc Pharmacother.</em> 2026. Journal article (accepted manuscript, advance access). <a href="https://doi.org/10.1093/ehjcvp/pvag109">doi:10.1093/ehjcvp/pvag109</a></p>
+</blockquote>
+<hr />
+<p>Paperpile links were not available to the pipeline, so the links above are DOIs. Paper 1's DOI is printed in the PDF. Paper 2's DOI was read from the download watermark in the page margin and should be checked (uncertain flag 12).</p>
+<h2>Extracted facts</h2>
+<p>Figures marked <strong>[spoken]</strong> were said aloud in the episode. Everything else is here for the first time.</p>
+<h3>Paper 1 — Deady et al. 2024</h3>
+<p><strong>Authors' stated rationale (p. 3):</strong> "A common issue with any distributed algorithm, especially for health care data, is the potential drop in performance when an algorithm developed at one site (site #1) is applied to a different site (site #2)." The stated aim was "to determine whether the results of the algorithm were generalizable by comparing the PPV results from site #1 to those from site #2", at a partner "using a different EHR platform than at the initial validation site" (p. 2). The wider decision is whether the FDA BEST initiative can scale semi-automated adverse event detection nationally.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Single-site external validation of a rules-based computable phenotype; PPV only; chart review as reference standard</td>
+</tr>
+<tr>
+<td>Setting, era</td>
+<td>Site #2, named as Cedars Sinai in Table 4; Epic Clarity database; 14 December 2020 to 28 April 2023 (see flag 3); look-back from 14 December 2019 for the clean window</td>
+</tr>
+<tr>
+<td>Data source and transfer</td>
+<td>Site EHR; cases sent via eHealth Exchange to the FDA BEST platform in FHIR format, including unstructured clinician notes</td>
+</tr>
+<tr>
+<td>Population</td>
+<td>694,151 patients <strong>[spoken, as "just under seven hundred thousand"]</strong>; 6,574,420 encounters; 114,254 inpatient encounters (78,946 inpatients)</td>
+</tr>
+<tr>
+<td>Phenotype definition</td>
+<td>Final or discharge diagnosis of myocarditis/pericarditis in an inpatient setting; at least one supporting observation, procedure or medication in the condition window; no prior diagnosis in the clean window (study period plus one year before); vaccine exposure with diagnosis in a 0–42 day risk window <strong>[42 days spoken]</strong></td>
+</tr>
+<tr>
+<td>Code lists</td>
+<td>Multimedia Appendix Tables S2–S6; not in the PDF supplied</td>
+</tr>
+<tr>
+<td>Change from site #1 algorithm</td>
+<td>Vaccine exposure requirement added; updated case definition used for clinician review</td>
+</tr>
+<tr>
+<td>Case funnel</td>
+<td>484 with diagnosis and supporting evidence → 30 meeting vaccine exposure criteria → 26 retrievable → 24 with sufficient evidence</td>
+</tr>
+<tr>
+<td>Why 4 were not retrieved</td>
+<td>Demographics matched multiple patients in the EHR; transfer blocked for privacy reasons</td>
+</tr>
+<tr>
+<td>Reference standard</td>
+<td>Two clinicians per case, full record including notes; third clinician adjudicates disagreement; categories definite / probable / possible / doubtful; definite + probable = true positive; possible + doubtful = false positive; insufficient evidence excluded from primary PPV</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Definite 3; probable 11; possible 0; doubtful 10; insufficient evidence 2 (7.7%)</td>
+</tr>
+<tr>
+<td><strong>Primary: PPV</strong></td>
+<td><strong>58.3% (95% CI 37.3%–76.9%)</strong>, 14/24, Agresti-Coull interval <strong>[spoken, with interval]</strong></td>
+</tr>
+<tr>
+<td>PPV, sensitivity analysis (insufficient = false positive)</td>
+<td>53.8% (95% CI 34.2%–72.5%), 14/26</td>
+</tr>
+<tr>
+<td>Site #1 PPV (Holdefer et al.)</td>
+<td>83.5% (95% CI 74.9%–89.6%) <strong>[83.5 spoken, interval in words]</strong>; alternate calculation 63.7% (95% CI 55.2%–71.4%)</td>
+</tr>
+<tr>
+<td>Site comparison</td>
+<td>Two-sample proportion test on primary PPVs "significant at a P&lt;.01"; alternate PPVs "not statistically significant at P&lt;.10" (see flag 4)</td>
+</tr>
+<tr>
+<td>Insufficient evidence, site #1 vs site #2</td>
+<td>"a quarter of myocarditis cases" at site #1 versus "less than 8%" here</td>
+</tr>
+<tr>
+<td>False positives</td>
+<td>Mostly an alternative diagnosis that better explained symptoms, "such as myocardial infarction or pulmonary embolism"</td>
+</tr>
+<tr>
+<td>Interrater reliability</td>
+<td>Cohen κ 0.699 (above 0.61, below the 0.80 threshold the authors cite)</td>
+</tr>
+<tr>
+<td>Implementation time</td>
+<td>200–250 hours <strong>[spoken]</strong>; team estimates about 20 hours at a further Epic site by reusing queries (an estimate, not measured)</td>
+</tr>
+<tr>
+<td>Funding</td>
+<td>FDA CBER BEST Initiative</td>
+</tr>
+<tr>
+<td>Conflicts</td>
+<td>Several authors employed by IBM Consulting and Cedars-Sinai Health System; FDA authors</td>
+</tr>
+<tr>
+<td>Ethics / registration</td>
+<td>Conducted as FDA Sentinel public health surveillance, not deemed research; no registration or protocol stated</td>
+</tr>
+</tbody>
+</table>
+<p>Answers to questions 1–5: (1) sensitivity, and with it specificity and negative predictive value; (2) closer to 60%, and the original site did better at 83.5%; (3) a competing diagnosis; (4) it narrows, 53.8% versus 63.7%; (5) 58.3% (37.3%–76.9%), and the algorithm and case definition both changed between sites.</p>
+<h3>Paper 2 — Bech-Drewes et al. 2026</h3>
+<p><strong>Authors' stated rationale (p. 3):</strong> "While cohort studies suggest that naproxen may be safer than ibuprofen in terms of cardiovascular outcomes when compared to no use, randomised direct head-to-head comparisons between ibuprofen and naproxen are limited and restricted to specific patient populations." The one trial (24,081 arthritis patients; primary composite HR 1.08, 95% CI 0.90–1.31; nonfatal MI HR 1.39, 95% CI 1.01–1.91) "had severe methodological limitations, including substantial nonadherence and loss to follow-up, as well as a low number of events, raising concerns about false-negative findings." Stated fix: "apply the target trial framework to compare the short-term cardiovascular and bleeding outcomes".</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Extracted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>Observational target trial emulation; 323 sequential monthly emulated trials (January 1996 to November 2022), pooled; active-comparator, new-user</td>
+</tr>
+<tr>
+<td>Setting, data</td>
+<td>Denmark; Civil Registration System, National Prescription Registry (redeemed prescriptions), National Patient Registry, Register of Causes of Death; individual-level linkage by personal identifier</td>
+</tr>
+<tr>
+<td>Eligibility</td>
+<td>Age ≥18; redeemed ibuprofen or naproxen prescription; no other NSAID prescription on that date or in the prior 365 days</td>
+</tr>
+<tr>
+<td>Exclusions</td>
+<td>Contraindications: ulcer disease or anti-ulcer drug use, gastrointestinal bleeding, inflammatory bowel disease, heart failure, thrombocytopenia (diagnoses in prior 5 years, prescriptions in prior 90 days). Low-adherence conditions: dementia, alcohol abuse, depression, schizophrenia, benzodiazepine use, antipsychotic use</td>
+</tr>
+<tr>
+<td>n</td>
+<td>7,143,555 ibuprofen and 489,110 naproxen initiations <strong>[spoken together as "more than seven and a half million"]</strong> among 3,411,954 unique individuals (see flag 9)</td>
+</tr>
+<tr>
+<td>Baseline</td>
+<td>Median age 47 vs 46; women 52.3% vs 58.3%; 1996–2000 entries 13.3% of ibuprofen vs 31.0% of naproxen initiations; no standardised differences reported</td>
+</tr>
+<tr>
+<td>Exposure analysis</td>
+<td>By initial prescription regardless of later adherence or switching ("proxy for intention-to-treat")</td>
+</tr>
+<tr>
+<td>Follow-up</td>
+<td>30 days <strong>[spoken]</strong>; authors state "no loss to follow-up"</td>
+</tr>
+<tr>
+<td>Primary outcomes</td>
+<td>Major vascular events (MI, ischaemic stroke, vascular death); major coronary events (MI, coronary death)</td>
+</tr>
+<tr>
+<td>Secondary outcomes</td>
+<td>Individual components; upper gastrointestinal bleeding</td>
+</tr>
+<tr>
+<td>Outcome ascertainment</td>
+<td>Registry diagnosis codes and cause-of-death register; codes in a supplementary table; validation of outcome definitions not described in the main text</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>Cox regression stratified by trial, robust sandwich variance clustered on the individual; adjusted for sex, age, calendar period, comorbidities, socioeconomic position, co-medication; no weighting or matching</td>
+</tr>
+<tr>
+<td>Multiplicity</td>
+<td>"No adjustment for multiplicity was made for any of the primary or secondary outcomes"</td>
+</tr>
+<tr>
+<td>Major vascular events, counts</td>
+<td>3,705 (0.05%) ibuprofen vs 251 (0.05%) naproxen <strong>[0.05% spoken]</strong></td>
+</tr>
+<tr>
+<td>Major vascular events, rates per 100,000 person-years</td>
+<td>639 (95% CI 618–660) vs 632 (558–715)</td>
+</tr>
+<tr>
+<td>Major vascular events, crude HR</td>
+<td>1.01 (95% CI 0.89–1.15)</td>
+</tr>
+<tr>
+<td><strong>Primary: major vascular events, adjusted HR</strong></td>
+<td><strong>1.18 (95% CI 1.02–1.37)</strong> <strong>[spoken, with interval]</strong></td>
+</tr>
+<tr>
+<td>Major coronary events</td>
+<td>1,739 (0.02%) vs 122 (0.03%); rates 300 (286–314) vs 307 (257–357); crude HR 0.98 (0.81–1.17); adjusted HR 1.17 (0.94–1.45)</td>
+</tr>
+<tr>
+<td>Ischaemic stroke</td>
+<td>1,899 vs 119; rates 327 vs 300; crude HR 1.09 (0.91–1.32); adjusted HR 1.28 (1.04–1.49 in abstract and text; 1.04–1.59 in Figure 2; see flag 7)</td>
+</tr>
+<tr>
+<td>Myocardial infarction</td>
+<td>1,431 vs 94; rates 247 vs 237; crude HR 1.04 (0.85–1.28); adjusted HR 1.22 (0.96–1.54)</td>
+</tr>
+<tr>
+<td>Vascular death</td>
+<td>599 vs 52; rates 103 vs 131; crude HR 0.79 (0.59–1.05); adjusted HR 0.96 (0.66–1.39)</td>
+</tr>
+<tr>
+<td>Coronary death</td>
+<td>404 vs 33; rates 70 vs 83; crude HR 0.84 (0.59–1.20); adjusted HR 1.22 (0.74–2.00)</td>
+</tr>
+<tr>
+<td>Upper GI bleeding</td>
+<td>1,228 (0.02%) vs 180 (0.04%); rates 212 (200–224) vs 453 (392–524); crude HR 0.47 (0.40–0.55); adjusted HR 0.51 (0.43–0.61) <strong>[0.51 spoken, interval in words]</strong></td>
+</tr>
+<tr>
+<td>Subgroups, major vascular events</td>
+<td>Female 1.20 (1.00–1.44); male 1.08 (0.94–1.24); age 18–49 1.34 (0.96–1.86); 50–69 0.94 (0.81–1.09); &gt;70 1.30 (1.09–1.56); 1996–2005 1.06 (0.91–1.23); 2006–2022 1.19 (1.01–1.39); prior PCI or CABG 1.35 (0.49–3.71)</td>
+</tr>
+<tr>
+<td>Subgroups, major coronary events</td>
+<td>Female 1.22 (0.91–1.65); male 1.01 (0.84–1.22); 18–49 1.45 (0.85–2.49); 50–69 0.91 (0.74–1.12); &gt;70 1.20 (0.92–1.57); 1996–2005 0.94 (0.76–1.16); 2006–2022 1.25 (0.98–1.60); prior PCI or CABG 1.73 (0.42–7.14)</td>
+</tr>
+<tr>
+<td>Sensitivity analyses</td>
+<td>First entry only; 60-day follow-up; both combined; excluding baseline aspirin users (3.9% and 4.0%); extra adjustment for antithrombotics. Reported as "not substantially different"; numbers in supplementary tables not supplied</td>
+</tr>
+<tr>
+<td>Dose</td>
+<td>"no substantial difference between estimates for low- and high-dose ibuprofen"; numbers in a supplementary table</td>
+</tr>
+<tr>
+<td>Over-the-counter use</td>
+<td>Low-dose ibuprofen was the only over-the-counter NSAID, "15%–20% of total NSAID sales"</td>
+</tr>
+<tr>
+<td>Funding</td>
+<td>Novo Nordisk Foundation grants (two authors and one further author); funders had no role</td>
+</tr>
+<tr>
+<td>Conflicts</td>
+<td>None declared relating to the paper; one author consults for Amgen</td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>"Pre-registered Clinical Trial Number: Not applicable"; protocol of the target trial in a supplementary table</td>
+</tr>
+</tbody>
+</table>
+<p>Answers to questions 6–10: (6) substantial non-adherence, loss to follow-up, few events; (7) exclusion of ulcer disease and anti-ulcer drug users; (8) no, crude HR 1.01; (9) ischaemic stroke; (10) 1.18 (1.02–1.37), and the crude comparison showed no difference.</p>
+<p><strong>One reading that is mine, not the authors'.</strong> The script suggests calendar period as a candidate for what moves the estimate from crude 1.01 to adjusted 1.18, based on the Table 1 imbalance in 1996–2000 entries and the period subgroup estimates. The paper does not report which covariate drives the shift. It is labelled as my reading in the audio.</p>
+<h2>Not reported</h2>
+<p><strong>Paper 1</strong></p>
+<ul>
+<li>Sensitivity, specificity, negative predictive value; no algorithm-negative charts reviewed <strong>[spoken]</strong></li>
+<li>Split of confirmed cases between myocarditis and pericarditis <strong>[spoken]</strong></li>
+<li>Age and sex of flagged or confirmed cases <strong>[spoken]</strong></li>
+<li>Vaccine product, dose number and interval to onset for flagged cases <strong>[spoken]</strong></li>
+<li>Code lists in the main paper (supplement only) <strong>[spoken]</strong></li>
+<li>Whether reviewing clinicians were blinded to vaccination status or to the algorithm output</li>
+<li>Identity of site #1 in this paper</li>
+<li>Validation of the 454 algorithm-positive cases without vaccine exposure in the window</li>
+<li>Measured (as opposed to estimated) implementation time at a further site</li>
+<li>Registration or pre-specified protocol</li>
+</ul>
+<p><strong>Paper 2</strong></p>
+<ul>
+<li>Adjusted absolute risk differences <strong>[spoken]</strong></li>
+<li>Whether outcome code definitions were validated (main text) <strong>[spoken]</strong></li>
+<li>Which covariate drives the crude-to-adjusted shift <strong>[spoken]</strong></li>
+<li>Indication for prescribing <strong>[spoken]</strong></li>
+<li>Naproxen dose; ibuprofen dose thresholds (main text) <strong>[spoken]</strong></li>
+<li>Negative control outcome, E-value or other quantitative bias analysis <strong>[spoken]</strong></li>
+<li>Numbers for sensitivity and dose analyses (supplement not supplied) <strong>[spoken]</strong></li>
+<li>Formal test of heterogeneity across subgroups</li>
+<li>Standardised differences or other balance diagnostics</li>
+<li>Proportional hazards check</li>
+<li>Total number screened and number excluded at each step (supplementary flowchart not supplied)</li>
+<li>Pre-registration (listed as not applicable) <strong>[spoken]</strong></li>
+</ul>
+<h2>Flagged as uncertain</h2>
+<p><strong>Paper 1</strong></p>
+<ol>
+<li><strong>Mangled interval sentence (p. 9, Textbox 1).</strong> "The 95% CI positive predictive value (PPV) for this study was 39.6%, between 37.3% and 76.9%." 39.6 is the width of the interval, not the PPV. Omitted from the script; mentioned only as a likely production error.</li>
+<li><strong>Number of cases validated (pp. 1, 7, 8).</strong> The abstract says 24 "underwent clinical validation"; the results say "For the 26 cases validated" and report κ on 26; Table 4 gives 26 total with 24 having sufficient evidence. Read as 26 reviewed, 24 judgeable. Spoken without digits as "about two dozen charts that could be fully judged".</li>
+<li><strong>Study end date (pp. 4, 5, 7).</strong> Text and Table 2 give 28 April 2023; Figure 3 gives 19 April 2023. Spoken as "April twenty twenty-three".</li>
+<li><strong>Significance of the between-site difference (pp. 8, 9).</strong> Primary PPVs differ "at a P&lt;.01"; alternate PPVs are "not statistically significant at P&lt;.10". No exact p-values. Spoken in words only ("no longer statistically clear").</li>
+<li><strong>Which case definition the reviewers used (p. 3).</strong> The text cites reference 9 for the "new case definition ... published in 2022", but reference 9 is a JAMA case series (Oster et al.); the Brighton definition (Sexson Tejtel et al.) is reference 17. Spoken as "a published case definition" and "an updated case definition".</li>
+<li><strong>"Comparable performance" alongside a decline (p. 8).</strong> The principal findings say the phenotype replicated "with comparable performance" and then report a decline in PPV. Hedged in the script: both readings fit inside the interval.</li>
+</ol>
+<p><strong>Paper 2</strong></p>
+<ol start="7">
+<li><strong>Ischaemic stroke upper confidence bound (pp. 2, 9, 22).</strong> 1.49 in abstract and text, 1.59 in Figure 2. Not spoken as a number; the lower bound of 1.04 agrees across all three.</li>
+<li><strong>Paracetamol use among naproxen initiators (pp. 8, 25).</strong> Text says 11.6%; Table 1 shows 29,040 (5.9%), identical to the opioid row beneath it. Not spoken.</li>
+<li><strong>3,411,954 appears twice with different meanings (p. 8).</strong> It is given as the number of unique individuals and, written "N=3.411.954", as the patients excluded in sensitivity analysis 1. Not spoken as a number; the script says only that one person could enter more than once.</li>
+<li><strong>Incidence rate units (pp. 6, 9, 22).</strong> Methods say per 1,000 person-years; results and Figure 2 use per 100,000. Rates not spoken.</li>
+<li><strong>Channelling sentence (pp. 13–14).</strong> The text says concerns about bleeding "associated with ibuprofen" may have led prescribers to give naproxen to higher bleeding-risk patients, which does not follow as written. Hedged in the script, with a prompt to check the original.</li>
+<li><strong>DOI.</strong> 10.1093/ehjcvp/pvag109 was read from the small rotated download watermark on the accepted manuscript, not from a printed DOI line. Not spoken. Check before citing.</li>
+<li><strong>Discussion overstates the coronary result (p. 10).</strong> It describes an "approximately 1.2-fold increased rate of major vascular events and major coronary events" and names death from ischaemic heart disease as a driver; the intervals for major coronary events (0.94–1.45) and coronary death (0.74–2.00) cross one. The script says the coronary composite "is not established".</li>
+<li><strong>Table 1 diabetes cell, naproxen column (p. 24).</strong> Extracted as 6,925 (3.5%), which is internally inconsistent with a denominator of 489,110; probably an extraction error on a watermarked page. Not spoken.</li>
+</ol>
+<h2>Key quotations</h2>
+<p><strong>Paper 1</strong> (<a href="https://doi.org/10.2196/54597">Deady 2024</a>)</p>
+<ul>
+<li>"can be distributed and replicated at a separate health care organization (site #2) with comparable performance. However, the study also revealed a decline in PPV" — Deady 2024, p. 8</li>
+<li>"Most false positives in this study occurred due to an alternative diagnosis that better explained the symptoms, such as myocardial infarction or pulmonary embolism" — Deady 2024, p. 8</li>
+<li>"It took about 200-250 hours to successfully implement the phenotype on site #2's Epic Clarity database." — Deady 2024, p. 7</li>
+</ul>
+<p><strong>Paper 2</strong> (<a href="https://doi.org/10.1093/ehjcvp/pvag109">Bech-Drewes 2026</a>)</p>
+<ul>
+<li>"large-scale randomized evidence remains limited" — Bech-Drewes 2026, p. 2</li>
+<li>"No adjustment for multiplicity was made for any of the primary or secondary outcomes" — Bech-Drewes 2026, p. 6</li>
+<li>"Unmeasured confounding cannot be excluded due to the observational nature of our study." — Bech-Drewes 2026, p. 13</li>
+</ul>
+<h2>Worth reading next</h2>
+<blockquote>
+<p>Holdefer AA, Pizarro J, Saunders-Hastings P, ... et al. Development of interoperable computable phenotype algorithms for adverse events of special interest to be used for biologics safety surveillance: validation study. <em>JMIR Public Health Surveill.</em> 2024;10:e49811. <a href="https://doi.org/10.2196/49811">doi:10.2196/49811</a></p>
+</blockquote>
+<p>The site #1 validation that supplies the 83.5% comparator; needed to see how different the two algorithms and case definitions really were. (Citation as given in paper 1's reference list, which truncates the author list.)</p>
+<blockquote>
+<p>Nissen SE, Yeomans ND, Solomon DH, ... et al. Cardiovascular safety of celecoxib, naproxen, or ibuprofen for arthritis. <em>N Engl J Med.</em> 2016;375:2519-2529. <a href="https://doi.org/10.1056/NEJMoa1611593">doi:10.1056/NEJMoa1611593</a></p>
+</blockquote>
+<p>The randomised head-to-head trial that paper 2 positions itself against; worth setting its ibuprofen-versus-naproxen estimates beside the emulation. (Citation as given in paper 2's reference list.)</p>
+<h2>Pipeline decisions recorded</h2>
+<ul>
+<li>Paperpile links unavailable; DOIs used throughout, and quotes cite pages as plain text.</li>
+<li><code>papers.json</code> had no year or DOI for either paper; both were taken from the PDFs.</li>
+<li>Supplementary files were not supplied for either paper. Code lists (paper 1) and sensitivity, dose and flowchart numbers (paper 2) are therefore listed as not reported and said aloud as not seen.</li>
+<li>Calendar years stating the study era were treated as era, not as spoken figures against the number budget.</li>
+<li>Paper 1 is a thin study and sits at the bottom of the standard range by design; nothing was padded.</li>
+</ul>
+<details>
+<summary>Spoken script</summary>
+
+The spoken text is in `episode-script.md` in this folder, kept as a separate file so it is not read during the listen.
+
+</details><details><summary>Spoken script</summary><p>Two papers built on routine health data today. The first, in the Journal of Medical Internet Research, is a validation study. It took a myocarditis and pericarditis detection algorithm built at one American hospital system and ran it at a second. A bit over half of the cases it flagged were real, on a very small sample, and that was worse than at the original site. The second, in the European Heart Journal's cardiovascular pharmacotherapy journal, is a Danish target trial emulation of ibuprofen against naproxen. Ibuprofen came with more vascular events, imprecisely estimated, and about half the upper gastrointestinal bleeding. Neither changes practice. Both sit close to your own methods.</p>
+<p>First paper. The United States Food and Drug Administration wants hospitals to detect suspected vaccine adverse events automatically and send them in, instead of waiting for voluntary reports. That only works if one algorithm can be handed from hospital to hospital and still be trusted. The earlier validation was done at a single site. The authors expect performance to drop when an algorithm moves to a new one. So they reran it at a second health system, on a different record platform.</p>
+<p>This is a single-site validation study, and the one accuracy measure it produces is positive predictive value. The site is the Cedars-Sinai system in Los Angeles, which runs Epic. The record covered just under seven hundred thousand patients, from the start of the vaccine rollout in December twenty twenty to April twenty twenty-three.</p>
+<p>The algorithm is rules-based. It needs an inpatient encounter with a final or discharge diagnosis of myocarditis or pericarditis. It needs at least one piece of supporting evidence around that diagnosis, meaning a relevant observation, procedure or medication. It needs a clean window beforehand with no earlier diagnosis. And for this study the team added a new requirement, a recorded vaccination in the forty-two days before the diagnosis. The code lists are in a supplementary appendix. I did not have that file.</p>
+<p>Flagged cases went through a health information exchange to the F-D-A's platform. The transfer used the Fast Healthcare Interoperability Resources standard, the one usually pronounced fire. Two clinicians then reviewed each chart, free-text notes included, against a published case definition. A third clinician settled disagreements. Definite and probable cases counted as true positives. Possible and doubtful cases counted as false positives. Cases with too little documentation to judge were left out of the main calculation.</p>
+<p>Before the results, work out what this design cannot give you. Only the charts the algorithm flagged were reviewed. Which accuracy measure is missing?</p>
+<p>…</p>
+<p>Sensitivity. Nobody reviewed the unflagged patients, so missed cases are invisible. The paper doesn't report sensitivity, specificity or negative predictive value.</p>
+<p>On to what they found. The algorithm travelled, but it lost accuracy on the way. Out of several million encounters it flagged only a few dozen cases. A few of those could not be retrieved, because the demographics matched more than one patient and privacy rules blocked the transfer. That left about two dozen charts that could be fully judged.</p>
+<p>The positive predictive value was fifty-eight point three percent, with a ninety-five percent confidence interval from thirty-seven point three to seventy-six point nine. That interval is the story. It is compatible with just over a third of flagged cases being real, and with about three quarters.</p>
+<p>At the original site the same phenotype had scored eighty-three point five percent, with a much tighter interval.</p>
+<p>A quick check. Was the positive predictive value at the new site closer to sixty percent or to eighty percent, and which site did better?</p>
+<p>…</p>
+<p>Closer to sixty. The original site did better, in the low eighties.</p>
+<p>So where did the false positives come from? Mostly from patients in whom another diagnosis explained the presentation better. The authors name myocardial infarction and pulmonary embolism. Missing data was not the main problem. Very few cases were set aside for insufficient evidence, far fewer than at the first site. So the live data feed carried enough clinical detail to adjudicate on.</p>
+<p>Try this one. For the false positives, was the main cause thin documentation or a competing diagnosis?</p>
+<p>…</p>
+<p>A competing diagnosis, such as myocardial infarction or pulmonary embolism. Thin documentation affected only a couple of cases.</p>
+<p>Two smaller results. Agreement between the two reviewers was substantial on the usual kappa labels, though short of the stricter threshold some authors ask for. And there is the cost. The hospital team needed two hundred to two hundred and fifty hours to implement and tune the query. They believe a second Epic site could reuse the work and do it in a small fraction of that time. That is the team's estimate, not a measurement.</p>
+<p>The paper doesn't report how the confirmed cases split between myocarditis and pericarditis. It doesn't give their age or sex. It doesn't say which vaccine product or dose came before them.</p>
+<p>Now, what to watch for. First, the comparison between the two sites is not like for like. Three things changed at once: the hospital, the algorithm and the case definition. The vaccination requirement was new at this site. The reviewers also worked to an updated case definition. So the drop cannot be pinned on the move alone, and the authors list those explanations themselves.</p>
+<p>Second, the handling of cases nobody could judge. The first site excluded about a quarter of its myocarditis cases for insufficient evidence. This site excluded very few. The authors reran both calculations with every one of those cases counted as a false positive.</p>
+<p>Predict the result. On that stricter calculation, does the gap between the two sites widen or narrow?</p>
+<p>…</p>
+<p>It narrows. The first site loses far more ground, because it had far more unjudgeable cases. On that calculation the difference between sites is no longer statistically clear.</p>
+<p>Third, the wording. The discussion describes performance at the two sites as comparable, and in the next breath reports a decline. With two dozen charts, both readings fit inside the interval. One sentence in the paper also gives a figure for the interval that looks like a production error. I've flagged it in the notes and left it out here.</p>
+<p>Generalisability is narrow as well. This is one Epic site, and the authors say results could differ in other installations and other vendors' systems.</p>
+<p>For your own work this is close to home. It is a validated myocarditis and pericarditis phenotype, and its predictive value moved a long way between two hospitals. The algorithm already demands an inpatient final diagnosis and supporting evidence beyond the code. Even so, roughly four in ten of the judgeable cases were not confirmed. Note also who was validated. Only the cases with a recorded vaccination in the window were reviewed. The large majority of algorithm-positive cases had no such vaccination and were never looked at. So this predictive value belongs to post-vaccination inpatient cases at one Los Angeles system. Borrowing it for a code-only definition in English hospital data would be a stretch.</p>
+<p>Before the second paper. What was the positive predictive value at the new site, and what feature of the comparison stops you blaming the drop on the change of hospital?</p>
+<p>…</p>
+<p>Fifty-eight point three percent, with a confidence interval from thirty-seven point three to seventy-six point nine. And the algorithm and the case definition both changed between sites, so the hospital is not the only difference. This is a feasibility result on two dozen charts. It is interesting, and it settles very little.</p>
+<p>The second paper is a different question, drug safety and not case finding. The link is methodological. The first paper asks whether a coded outcome can be trusted. The second takes its coded outcomes as given.</p>
+<p>A patient needs an anti-inflammatory, and the choice is ibuprofen or naproxen. Naproxen has the reputation for being kinder to the heart. The authors point out that this rests largely on cohort studies comparing each drug with no use. The one large randomised head-to-head trial, in arthritis patients, was inconclusive on its primary outcome. They blame non-adherence, loss to follow-up and too few events. Their answer is to emulate a head-to-head trial across the whole Danish population, where follow-up is complete.</p>
+<p>Test yourself on that. According to these authors, what went wrong in the randomised trial?</p>
+<p>…</p>
+<p>Substantial non-adherence, loss to follow-up and a low number of events. So its null primary result could have been a false negative.</p>
+<p>The design is observational. It is a target trial emulation built on Danish national registries, covering nineteen ninety-six to twenty twenty-two. The team specified a hypothetical pragmatic trial and then emulated it once for every calendar month. That gives a sequence of several hundred monthly trials, pooled into one model.</p>
+<p>Entry was the first redeemed prescription for either drug, in an adult with no anti-inflammatory prescription in the previous year. That is an active-comparator, new-user design. People were excluded for contraindications. Those were ulcer disease or anti-ulcer drugs, previous gastrointestinal bleeding, inflammatory bowel disease, heart failure and thrombocytopenia. People were also excluded for conditions thought to undermine adherence, such as dementia, alcohol misuse and depression.</p>
+<p>Analysis was by the initial prescription, whatever happened afterwards, as a stand-in for intention to treat. Follow-up was thirty days. The scale is more than seven and a half million treatment initiations. The great majority were ibuprofen, and one person could enter more than once.</p>
+<p>There were two primary outcomes, both composites. Major vascular events meant myocardial infarction, ischaemic stroke or vascular death. Major coronary events meant myocardial infarction or coronary death. Upper gastrointestinal bleeding was a secondary outcome. Outcomes came from hospital diagnosis codes and the cause of death register. The main text doesn't say whether those outcome definitions were validated. The hazard ratios came from a Cox model stratified by trial. It adjusted for age, sex, calendar period, comorbidity, co-medication and socioeconomic position. Adjustment was by regression alone.</p>
+<p>A design question. Which exclusion matters most when you come to read the bleeding result?</p>
+<p>…</p>
+<p>Anyone with ulcer disease or on an anti-ulcer drug was excluded. So the bleeding comparison is in people who were not on gastroprotection at the start.</p>
+<p>The findings. In raw terms almost nothing separated the two drugs on vascular events. Within thirty days, a major vascular event occurred in zero point zero five percent of both groups. That is about one in two thousand. The crude hazard ratio sat almost exactly on one.</p>
+<p>After adjustment, ibuprofen came out higher. The adjusted hazard ratio for major vascular events was one point one eight, with a ninety-five percent confidence interval from one point zero two to one point three seven. The lower end of that interval is next to nothing. The upper end is more than a third higher. The paper gives only a relative effect after adjustment. It doesn't report an adjusted absolute risk difference.</p>
+<p>Stop on that. Before adjustment, was there any difference in vascular events between the two drugs?</p>
+<p>…</p>
+<p>No. The crude rates were nearly identical and the crude hazard ratio was essentially one. The signal exists only after adjustment.</p>
+<p>The second primary outcome, major coronary events, pointed the same way with a similar point estimate. Its interval crossed one, so that result is not established. Among the components, ischaemic stroke was clearly higher with ibuprofen. Myocardial infarction leaned the same way, with an interval that included no effect. Vascular death was not increased at all.</p>
+<p>Which component carried the composite, ischaemic stroke or vascular death?</p>
+<p>…</p>
+<p>Ischaemic stroke. Vascular death showed no increase, which pulled the composite estimate down.</p>
+<p>Then the other side of the ledger. Upper gastrointestinal bleeding went firmly in ibuprofen's favour. The adjusted hazard ratio was zero point five one, with an interval well clear of one. That is about half the bleeding rate. Unlike the vascular result, it was already there in the crude data.</p>
+<p>Subgroups by sex, age, calendar period and pain condition showed no clear pattern, and most were imprecise. The age bands did not line up neatly. The youngest and oldest groups had estimates above one, and the middle band sat slightly below it. The authors read that as no substantial heterogeneity. The estimate in patients with previous coronary revascularisation was far too wide to read.</p>
+<p>The sensitivity analyses and the dose analysis are described as consistent with the main result. One of them restricted each person to a single entry, which matters when people can enter repeatedly. The numbers are in supplementary tables. I did not have those, so I can't give them.</p>
+<p>What to watch for. The first thing is that shift from crude to adjusted. A result that appears only after adjustment depends entirely on the model. The paper doesn't show which covariate moved the estimate. The baseline table offers one candidate. Naproxen initiations were concentrated in the earliest years of the study, far more than ibuprofen's were. And in the subgroup by calendar period, the estimate for the earlier years was close to one. The intervals for the two periods overlap, so that is a lead and not a finding. It is my reading of the tables, not the authors'.</p>
+<p>Second, confounding by indication and by dose. There is no information on why either drug was prescribed. The main text gives no dosing detail for naproxen. Over-the-counter ibuprofen is invisible to the registry. The authors cite Danish data putting it at a minority of sales. They also raise channelling, with prescribers steering patients by perceived bleeding risk. Their sentence on its direction is hard to follow as printed, so check it in the original. The paper reports no negative control outcome and no quantitative bias analysis.</p>
+<p>Third, the precision rests on the smaller arm. Naproxen contributed only a few hundred vascular events. Two primary outcomes and several secondary ones were tested with no correction for multiplicity, and the headline interval only just excludes one. The authors list pre-registration as not applicable.</p>
+<p>One point on applying it. The authors advise considering a proton pump inhibitor, particularly with naproxen. Their bleeding estimate comes from people who were not taking one.</p>
+<p>For your own methods work this is a tidy template. It has sequential monthly trials, new users and an active comparator. It also has a short window in which the first prescription is a fair proxy for exposure. If you rebuilt it in the Clinical Practice Research Datalink, two checks would come first. One is how much over-the-counter supply the data miss. The other is whether the crude-to-adjusted shift reproduces.</p>
+<p>To close this one. What was the adjusted hazard ratio for major vascular events, and what feature of the crude data should make you cautious about it?</p>
+<p>…</p>
+<p>One point one eight, with a confidence interval from one point zero two to one point three seven. And the crude comparison showed no difference at all, so the result rests on the adjustment model. It fits naproxen's reputation. It is not strong enough to change what you prescribe.</p>
+<p>So where do these land. The phenotype paper shows a myocarditis and pericarditis algorithm can be moved to a new hospital, at a cost in accuracy that two dozen charts cannot size. The Danish emulation supports a cardiovascular edge for naproxen of uncertain size, and a clear bleeding edge for ibuprofen in people without gastroprotection. The two don't bear on each other clinically. Of the pair, the emulation is the stronger evidence, because of its scale and its complete follow-up. The validation paper is the one to read in full, starting with its supplementary code lists.</p></details></body></html>
